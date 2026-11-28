@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "title": "今天发现的好产品",
+  "products": [
+    {
+      "id": "airoom",
+      "name": "airoom",
+      "what": "把每个项目变成一间房间、每个 Claude Code 会话变成桌前的机器人，在一块只监听本机的屏幕上查看、介入并批准它们要运行的命令。免费开源，使用你已有的 Claude Code 登录，无需新账号。",
+      "problem": "同时开着多个编码 agent 时，人要在许多终端之间来回切，也难以及时看到谁在等批准、谁被堵住。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/airoom-office-day.png",
+          "alt": "airoom 官方落地页中的日间控制室插画：多个项目房间和桌前的 agent"
+        },
+        {
+          "src": "discoveries/2026-11-29/airoom-office-night.png",
+          "alt": "airoom 官方落地页中的夜间控制室插画：仍在工作、并等待人批准的 agent"
+        }
+      ]
+    },
+    {
+      "id": "dex",
+      "name": "Dex",
+      "what": "面向编码 agent 的分析引擎：指向你的数据后，它会探索数据格局、生成模型与指标，并在漂移到达生产前指出该修什么。其中的 Telemetry 是开源的分析可观测层，数据留在你的仓库和本地目录。",
+      "problem": "分析流水线每天都在出数，但模型和指标的维护仍靠人盯；agent 也缺少一套能解释数据语义、并在漂移时给出可修复线索的工作方式。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/dex-og.png",
+          "alt": "Dex 官方介绍：让 agent 构建你的分析"
+        },
+        {
+          "src": "discoveries/2026-11-29/dex-telemetry-og.png",
+          "alt": "Dex Telemetry 官方介绍：开源的分析可观测层"
+        }
+      ]
+    },
+    {
+      "id": "curiosity-echo",
+      "name": "Echo",
+      "what": "Curiosity Studio 里每个人默认对话的助手。它只基于该成员自己的邮件、聊天、文件、日历、工单和笔记来起草回复、应答邀请或改文件，每一步先以卡片出示，批准后才执行。",
+      "problem": "工作助手如果看不到你自己的邮件和日程就帮不上忙；一旦能读这些数据，又不能在未确认时直接改掉你的回复、会议或文件。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/echo-header.png",
+          "alt": "Curiosity 官方博文《Meet Echo》的标题配图"
+        },
+        {
+          "src": "discoveries/2026-11-29/curiosity-studio-og.png",
+          "alt": "Curiosity Studio 官方介绍图"
+        }
+      ]
+    },
+    {
+      "id": "aigo-2-0",
+      "name": "AI:GO 2.0",
+      "what": "在个人电脑上运行本地语言、视觉、图像和语音模型的桌面应用。把工作文件夹交给 Cowork 后，agent 只在允许的目录里读改文件，并在 Microsoft Execution Containers 沙箱中执行代码；支付、发送和删除等敏感动作需要人批准。",
+      "problem": "想让 agent 处理本地真实文件，又不想把敏感内容送进云端，也不希望它在没有隔离的情况下读写任意目录或联网。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/aigo-chat.png",
+          "alt": "AI:GO 以聊天为中心的主界面"
+        },
+        {
+          "src": "discoveries/2026-11-29/aigo-cowork.png",
+          "alt": "AI:GO 的 Cowork：在指定工作文件夹里让 agent 处理文件"
+        }
+      ]
+    },
+    {
+      "id": "tripo-studio-mcp",
+      "name": "Tripo Studio MCP",
+      "what": "官方 MCP 服务器，让 Codex、Claude Code、Cursor 和 Manus 等 agent 通过对话调用 Tripo Studio 的文本/图像转 3D、网格优化、纹理、绑定与动画工具，使用已有 Studio 积分，不必另配 API key。",
+      "problem": "3D 生成工具以前主要停在网页工作室里，编码或对话 agent 很难在同一轮对话里继续改模型、贴图或绑定。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/tripo-mcp-hero.webp",
+          "alt": "Tripo 官方博文配图：在 AI agent 中创建 3D"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "file",
+          "src": "https://cdn-blog.holymolly.ai/media/production/tripo-studio-mcp-tripo-studio-mcp-introduction-65808c22c191.mp4",
+          "poster": "discoveries/2026-11-29/tripo-mcp-hero.webp",
+          "title": "Tripo Studio MCP 官方介绍"
+        },
+        {
+          "provider": "file",
+          "src": "https://cdn-blog.holymolly.ai/media/production/tripo-studio-mcp-codex-tripo-blender-scene-demonstration-59b355b4ca18.mp4",
+          "poster": "discoveries/2026-11-29/tripo-mcp-hero.webp",
+          "title": "从参考图到 Blender 场景的官方演示"
+        }
+      ]
+    },
+    {
+      "id": "district-assurance-1-0",
+      "name": "District Assurance 1.0",
+      "what": "开源 TypeScript 引擎，用在处理账户、支付和门禁的自动电话线路上：通话中的模型可以提出请求，只有你的代码经该引擎才能答应。它核验来电者、把对方确认的内容归档、向已登记号码发送支付链接，并留下可核验的步骤账本。",
+      "problem": "语音 agent 可能被说动，从而在未核验来电者的情况下改账户、发起支付或开门；通话过程也往往留不下可出示的证据。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/district-assurance-launch.webp",
+          "alt": "Distronode 官方新闻稿配图：District Assurance 1.0 在 Product Hunt 发布"
+        },
+        {
+          "src": "discoveries/2026-11-29/district-assurance-og.jpg",
+          "alt": "District Assurance 1.0 官方介绍图"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "gCzidc1O1tc",
+          "title": "The Whole Front Door, Verified | District Assurance by Distronode"
+        }
+      ]
+    }
+  ]
+}
