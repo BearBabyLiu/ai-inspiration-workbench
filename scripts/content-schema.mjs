@@ -70,6 +70,46 @@ function ideaFields(value, name) {
   return result
 }
 
+function mediaPath(value, name) {
+  const src = string(value, name)
+  if (/^https?:\/\//i.test(src) && URL.canParse(src)) return src
+  requireField(!/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(src) &&
+    !src.includes('\\') && !src.split('/').includes('..') && src === src.trim(), name, '需要站内路径或 HTTP(S) 链接')
+  return src
+}
+
+export function parseProducts(value, name) {
+  const ids = new Set()
+  return list(value, name, (product, field) => {
+    object(product, field)
+    const { id } = product
+    requireField(validId(id) && !ids.has(id), field + '.id', '需要当日唯一的产品标识')
+    ids.add(id)
+    const result = { id }
+    for (const key of ['name', 'what', 'problem']) result[key] = string(product[key], field + '.' + key)
+    if (product.images !== undefined) result.images = list(product.images, field + '.images', (image, key) => {
+      object(image, key)
+      return { src: mediaPath(image.src, key + '.src'), alt: string(image.alt, key + '.alt') }
+    })
+    if (product.videos !== undefined) result.videos = list(product.videos, field + '.videos', (video, key) => {
+      object(video, key)
+      const { provider } = video
+      const item = { provider }
+      if (provider === 'youtube') {
+        requireField(typeof video.id === 'string' && /^[A-Za-z0-9_-]{11}$/.test(video.id), key + '.id', '需要 YouTube 视频 ID')
+        item.id = video.id
+      } else {
+        requireField(provider === 'file', key + '.provider', '需要 youtube 或 file')
+        item.src = mediaPath(video.src, key + '.src')
+        if (video.poster !== undefined) item.poster = mediaPath(video.poster, key + '.poster')
+      }
+      if (video.title !== undefined) item.title = string(video.title, key + '.title')
+      return item
+    })
+    return result
+  })
+}
+
 export function parseDelivery(value, isExample) {
   object(value, '投递')
   requireField(value.schema_version === '1.0', 'schema_version', '需要字符串 "1.0"')
@@ -95,7 +135,10 @@ export function parseDelivery(value, isExample) {
       capabilities[key] = { now: string(entry.now, name + '.now'), forecast_6mo: string(entry.forecast_6mo, name + '.forecast_6mo') }
     }
   }
-  return { idea, brief: { date: day, idea_id: idea?.id ?? null, signals, capabilities,
+  const discovery = value.discovered_products === undefined ? undefined : {
+    date: day, timezone, title: '今天发现的好产品', products: parseProducts(value.discovered_products, 'discovered_products')
+  }
+  return { idea, discovery, brief: { date: day, idea_id: idea?.id ?? null, signals, capabilities,
     window: string(value.window, 'window'), coverage_notes: string(value.coverage_notes, 'coverage_notes', !!idea), example } }
 }
 

@@ -325,6 +325,45 @@ function BriefSections({ brief }: { brief?: Brief }) {
     </div>
   )
 }
+function mediaUrl(src: string) {
+  return /^https?:\/\//i.test(src) ? src : base + src.replace(/^\/+/, '')
+}
+
+function ProductCards({ discovery }: Pick<Brief, 'discovery'>) {
+  if (!discovery?.products.length) return null
+  return (
+    <section className="discoveries">
+      <SectionHead title={discovery.title} icon={<Telescope />} />
+      <div className="product-grid">
+        {discovery.products.map(({ id, name, what, problem, images, videos }) => (
+          <article className="product-card" key={id}>
+            <h3>{name}</h3>
+            <p>{what}</p>
+            <p className="product-problem"><strong>解决什么问题</strong>{problem}</p>
+            {!!images?.length && (
+              <div className="product-images">
+                {images.map(image => (
+                  <a key={image.src} href={mediaUrl(image.src)} target="_blank" rel="noreferrer">
+                    <img src={mediaUrl(image.src)} alt={image.alt} loading="lazy" />
+                  </a>
+                ))}
+              </div>
+            )}
+            {videos?.map(video => video.provider === 'youtube' ? (
+              <iframe key={video.id} src={'https://www.youtube.com/embed/' + video.id}
+                title={video.title || name} loading="lazy" allow="encrypted-media; picture-in-picture"
+                referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+            ) : (
+              <video key={video.src} src={mediaUrl(video.src)} controls playsInline preload="none"
+                aria-label={video.title || name} poster={video.poster && mediaUrl(video.poster)} />
+            ))}
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
 function Today({
   data,
   reload,
@@ -412,6 +451,7 @@ function Today({
           </a>
         </div>
       )}
+      <ProductCards discovery={brief?.discovery} />
       <BriefSections brief={brief} />
     </>
   )

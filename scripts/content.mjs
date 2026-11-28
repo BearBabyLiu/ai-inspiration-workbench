@@ -2,7 +2,7 @@ import { createHash, randomUUID } from 'node:crypto'
 import { link, mkdir, readFile, readdir, rename, unlink, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { markdown, parseDelivery, parseIdea, parseMarkdown, serializeIdea } from './content-schema.mjs'
+import { markdown, parseDelivery, parseIdea, parseMarkdown, parseProducts, serializeIdea } from './content-schema.mjs'
 export { parseIdea, serializeIdea, validId } from './content-schema.mjs'
 
 async function optional(operation, fallback) {
@@ -43,9 +43,9 @@ export async function readContent(root = process.cwd()) {
   const examples = await deliveries(path.join(data, 'inbox/examples'), true)
   const ideas = new Map()
   const briefs = new Map()
-  for (const { idea, brief } of examples) {
+  for (const { idea, brief, discovery } of examples) {
     if (idea) ideas.set(idea.id, idea)
-    briefs.set(brief.date, brief)
+    briefs.set(brief.date, { ...brief, discovery })
   }
   for (const file of await entries(path.join(data, 'ideas'), '.md')) {
     const idea = await fromFile(file, parseIdea)
@@ -55,6 +55,16 @@ export async function readContent(root = process.cwd()) {
   for (const file of await entries(path.join(data, 'signals'), '.md')) {
     const brief = await fromFile(file, text => parseMarkdown(text).meta)
     briefs.set(brief.date, brief)
+  }
+  for (const file of await entries(path.join(data, 'discoveries'), '.json')) {
+    const discovery = await fromFile(file, text => {
+      const { date, title, products } = JSON.parse(text)
+      if (path.basename(file) !== date + '.json') throw new Error('文件名需要与 date 匹配')
+      if (typeof title !== 'string' || !title.trim()) throw new Error('缺少产品区标题')
+      return { date, title, products: parseProducts(products, 'products') }
+    })
+    const brief = briefs.get(discovery.date)
+    if (brief) brief.discovery = discovery
   }
   const principles = await optional(readFile(path.join(data, 'principles/principles.md'), 'utf8'), '')
   const log = await optional(readFile(path.join(data, 'principles/feedback-log.md'), 'utf8'), '')
@@ -151,6 +161,9 @@ async function importInbox(root, pending) {
         await atomicWrite(latest, markdown({ date: brief.date, example: brief.example },
           '# 能力地图\n\n' + sections.join('\n\n')))
       }
+    }
+    if (delivery.discovery) {
+      await atomicWrite(path.join(data, 'discoveries', brief.date + '.json'), JSON.stringify(delivery.discovery, null, 2) + '\n')
     }
     await archive(delivery, path.join(data, 'inbox/processed'))
   }

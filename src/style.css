@@ -992,3 +992,48 @@ select option {
   font-size: 13px;
   color: var(--accent);
 }
+
+.discoveries {
+  margin-top: 32px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.product-card {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.75;
+}
+.product-card h3 {
+  font: 600 23px/1.3 var(--serif);
+}
+.product-problem {
+  color: var(--muted);
+}
+.product-problem strong {
+  display: block;
+  color: var(--accent);
+  font-size: 12px;
+}
+.product-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 105px), 1fr));
+  gap: 8px;
+}
+.product-images img, .product-card video, .product-card iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg);
+  object-fit: contain;
+}

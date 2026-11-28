@@ -290,6 +290,14 @@ UTF-8，结构如下（V1 按此解析；未知字段忽略，必要字段缺失
 
 若某日没有值得提出的灵感：Grok 可能不投递，或投递 `"idea": null` 且带 `coverage_notes`。此时只更新信号（如有），首页显示「今日无新灵感」，不得自动生成替代灵感。
 
+schema 1.0 可在顶层附带 `discovered_products` 数组。每个产品包含当日唯一的 `id`、产品名 `name`、主要用途 `what` 和解决的问题 `problem`。可选的 `images` 和 `videos` 均为数组，可以省略或留空。
+
+- 图片条目为 `{ "src": "discoveries/YYYY-MM-DD/demo.webp", "alt": "图片说明" }`。
+- YouTube 条目为 `{ "provider": "youtube", "id": "rEcI1MYLdjc", "title": "演示标题" }`。
+- 文件视频条目包含 `provider: "file"` 和 `src`，可附带 `poster` 和 `title`。媒体地址可使用 HTTPS 外链或相对于 `public/` 的站内路径。
+
+导入时，数组写入 `data/discoveries/YYYY-MM-DD.json` 的 `products` 字段，构建时按日期关联到简报。省略该字段会保留已有的当日产品数据。传入空数组会清空当日产品列表。当天没有产品时，首页直接从灵感进入信号流。
+
 请同时实现 `npm run validate:inbox`，用于检查示例文件是否符合 schema。
 
 在 `data/inbox/examples/` 放 1–2 个真实结构的示例（可用明显的示例数据，并在文件中标明是 example）。本地启动和 Pages 构建都应能展示这些示例，方便先看界面效果。

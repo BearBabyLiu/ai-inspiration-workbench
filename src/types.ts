@@ -36,7 +36,19 @@ export type Idea = {
   status_updated_at: string
   example: boolean
 }
+export type Product = {
+  id: string
+  name: string
+  what: string
+  problem: string
+  images?: { src: string; alt: string }[]
+  videos?: (
+    | { provider: 'youtube'; id: string; title?: string }
+    | { provider: 'file'; src: string; poster?: string; title?: string }
+  )[]
+}
 export type Brief = {
+  discovery?: { title: string; products: Product[] }
   date: string
   idea_id: string | null
   signals: Source[]
