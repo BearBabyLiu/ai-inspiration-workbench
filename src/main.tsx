@@ -7,30 +7,24 @@ import {
   ArrowLeft,
   ArrowRight,
   ArrowUpRight,
-  AudioLines,
   BookOpen,
   CalendarDays,
   Check,
   ChevronDown,
   Compass,
   Crosshair,
-  ExternalLink,
-  Github,
-  Globe2,
   Layers3,
-  Newspaper,
   Orbit,
   Radio,
   Search,
   SlidersHorizontal,
   Telescope,
   X,
-  Youtube,
 } from 'lucide-react'
 import ReactMarkdown from 'react-markdown'
 import { Instrument } from './Instrument'
 import { states } from './types'
-import type { Brief, Content, Idea, Source, Status } from './types'
+import type { Brief, Content, Idea, Status } from './types'
 import './style.css'
 
 const base = import.meta.env.BASE_URL
@@ -217,111 +211,8 @@ function Hero({
         <span>
           <Crosshair size={13} /> {dateLabel(idea.date)}
         </span>
-        <span>
-          {idea.example ? '示例投递 · ' : ''}
-          {idea.sources.length} 条来源证据
-        </span>
+        {idea.example && <span>示例投递</span>}
       </div>
-    </div>
-  )
-}
-function SourceIcon({ name }: { name: string }) {
-  const Icon = /github/i.test(name)
-    ? Github
-    : /youtube/i.test(name)
-      ? Youtube
-      : /hacker news/i.test(name)
-        ? null
-        : /微信|Fun AI Everyday/i.test(name)
-          ? Newspaper
-          : Globe2
-  return (
-    <span className="source-icon">
-      {Icon ? <Icon size={19} strokeWidth={1.6} /> : <b>Y</b>}
-    </span>
-  )
-}
-function Sources({ items }: { items: Source[] }) {
-  return (
-    <div className="sources">
-      {items.map((s, i) => (
-        <a
-          className="source-row"
-          key={s.url + i}
-          href={s.url}
-          target="_blank"
-          rel="noreferrer"
-        >
-          <SourceIcon name={s.platform} />
-          <div className="source-content">
-            <div className="source-meta">
-              <strong>{s.platform}</strong>
-              {s.date && <time>{dateLabel(s.date)}</time>}
-            </div>
-            <h3>{s.title}</h3>
-            {s.summary && <p>{s.summary}</p>}
-            {s.metrics && <small>{s.metrics}</small>}
-          </div>
-          <ArrowUpRight className="out" size={16} />
-        </a>
-      ))}
-    </div>
-  )
-}
-const capLabels: Record<string, string> = {
-  image: '图像',
-  video: '视频',
-  audio: '音频',
-  text: '文本',
-  agent: 'Agent',
-}
-function BriefSections({ brief }: { brief?: Brief }) {
-  if (!brief) return null
-  const caps = Object.entries(brief.capabilities || {}).filter(
-    ([, v]) => v && (v.now || v.forecast_6mo),
-  )
-  return (
-    <div className={'brief-grid' + (caps.length ? '' : ' single')}>
-      <section>
-        <SectionHead
-          title={brief.date === today ? '今日信号流' : '本期信号流'}
-          icon={<AudioLines />}
-          aside={<span className="count">{brief.signals.length} 条信号</span>}
-        />
-        {brief.window && <div className="window">{brief.window}</div>}
-        {brief.signals.length ? (
-          <Sources items={brief.signals} />
-        ) : (
-          <p className="muted">本次投递未收录信号。</p>
-        )}
-        {brief.coverage_notes && (
-          <p className="coverage">{brief.coverage_notes}</p>
-        )}
-      </section>
-      {caps.length > 0 && (
-        <section>
-          <SectionHead title="能力变化" icon={<Orbit />} />
-          <div className="cap-list">
-            {caps.map(([k, v]) => (
-              <article key={k}>
-                <h3>{capLabels[k] || k}</h3>
-                {v.now && (
-                  <p>
-                    <b>当前</b>
-                    {v.now}
-                  </p>
-                )}
-                {v.forecast_6mo && (
-                  <p>
-                    <b>半年预测</b>
-                    {v.forecast_6mo}
-                  </p>
-                )}
-              </article>
-            ))}
-          </div>
-        </section>
-      )}
     </div>
   )
 }
@@ -452,7 +343,6 @@ function Today({
         </div>
       )}
       <ProductCards discovery={brief?.discovery} />
-      <BriefSections brief={brief} />
     </>
   )
 }
@@ -540,8 +430,6 @@ function Research({
     ['服务谁', idea.who],
     ['核心痛点', idea.problem && idea.problem.trim() !== idea.pain.trim() ? idea.pain : undefined],
     ['为什么是现在', idea.why_now],
-    ['当前模型能力', idea.capabilities_now],
-    ['半年赌注 · 预测', idea.capabilities_6mo],
     ['最小验证方式', idea.validation],
     ['停掉条件', idea.kill_criteria],
   ] as const
@@ -554,8 +442,6 @@ function Research({
           {idea.body_markdown && <Markdown>{idea.body_markdown}</Markdown>}
         </section>
         <aside>
-          <SectionHead title="来源证据" icon={<ExternalLink />} />
-          <Sources items={idea.sources} />
           <SectionHead title="判断记录" icon={<BookOpen />} />
           <div className="decision">
             <Seal status={idea.status} />
@@ -612,7 +498,6 @@ function Library({ data }: { data: Content }) {
   const [q, Q] = useState(''),
     [state, S] = useState(''),
     [tag, T] = useState(''),
-    [platform, P] = useState(''),
     [from, F] = useState(''),
     [until, U] = useState('')
   const ideas = ordered(data.ideas)
@@ -624,7 +509,6 @@ function Library({ data }: { data: Content }) {
     (i) =>
       (!state || i.status === state) &&
       (!tag || i.tags.includes(tag)) &&
-      (!platform || i.sources.some((s) => s.platform === platform)) &&
       (!from || i.date >= from) &&
       (!until || i.date <= until) &&
       [
@@ -636,10 +520,7 @@ function Library({ data }: { data: Content }) {
         i.why_now,
         i.validation,
         i.kill_criteria,
-        ...i.capabilities_now,
-        ...i.capabilities_6mo,
         ...i.tags,
-        ...i.sources.flatMap((s) => [s.title, s.platform]),
       ]
         .join(' ')
         .toLowerCase()
@@ -649,7 +530,6 @@ function Library({ data }: { data: Content }) {
     Q('')
     S('')
     T('')
-    P('')
     F('')
     U('')
   }
@@ -671,7 +551,7 @@ function Library({ data }: { data: Content }) {
           <input
             type="search"
             aria-label="搜索灵感"
-            placeholder="搜索标题、正文、标签或来源"
+            placeholder="搜索标题、正文或标签"
             value={q}
             onChange={(e) => Q(e.target.value)}
           />
@@ -689,14 +569,6 @@ function Library({ data }: { data: Content }) {
             value={tag}
             options={options(ideas.flatMap((i) => i.tags))}
             onChange={T}
-          />
-          <Select
-            label="全部来源"
-            value={platform}
-            options={options(
-              ideas.flatMap((i) => i.sources.map((s) => s.platform)),
-            )}
-            onChange={P}
           />
           <label className="date-filter">
             从{' '}
@@ -718,7 +590,7 @@ function Library({ data }: { data: Content }) {
               onChange={(e) => U(e.target.value)}
             />
           </label>
-          {(q || state || tag || platform || from || until) && (
+          {(q || state || tag || from || until) && (
             <button className="clear" onClick={clear}>
               <X size={13} />
               重置
