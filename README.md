@@ -13,7 +13,7 @@ npm run import:inbox
 npm run dev
 ```
 
-打开终端输出的本地地址，默认是 `http://localhost:5173/ai-inspiration-workbench/`。随仓附有三条标记为示例的灵感，日期固定。跨日未收到新投递时，今日页会标明尚未送达，并展示最近一期。收到 `idea: null` 的当日简报时，只呈现本轮研究情况。
+打开终端输出的本地地址，默认是 `http://localhost:5173/ai-inspiration-workbench/`。跨日未收到新投递时，今日页会标明尚未送达，并展示最近一期。收到 `idea: null` 的当日简报时，只呈现本轮研究情况。
 
 选择「灵感库」可按日期、状态、来源和标签组合筛选，用关键词查找正文或来源。浏览器地址栏中的详情链接可以直接分享。所有者从本机开发页选择状态并填写原因后，状态写入对应 Markdown，反馈逐行保存在 `feedback-log.md`。重新启动后依然可见。判断原则供研究侧参考并更新。
 
@@ -22,7 +22,6 @@ npm run dev
 | 位置 | 用途 |
 | --- | --- |
 | `data/inbox/YYYY-MM-DD-brief.json` | 等待导入的每日研究投递，UTF-8、schema 版本 1.0 |
-| `data/inbox/examples/` | 完整投递样例，含 `example: true` |
 | `data/inbox/processed/` | 已处理的原始投递 |
 | `data/ideas/` | 每条灵感的 YAML frontmatter、Markdown 正文及所有者决定 |
 | `data/signals/` | 按日保存简报、信号和当日能力判断 |
@@ -30,7 +29,7 @@ npm run dev
 | `data/principles/` | 当前判断原则和按北京时间记录的反馈流水 |
 | `public/content.json` | 从仓库数据生成的浏览器只读快照 |
 
-按 [完整投递约定](CODEX-SPEC.md) 准备 JSON，可参照 [示例](data/inbox/examples/2026-11-28-brief.json)。正式投递移除示例标记，填写真实日期、唯一 ID 与证据链接，缺少互动数据时留空。公众号仅接受 Fun AI Everyday。没有值得验证的灵感时，提交 `"idea": null`，并在 `coverage_notes` 写明覆盖情况。
+按 [完整投递约定](CODEX-SPEC.md) 准备 JSON。正式投递不要加示例标记，填写真实日期、唯一 ID 与证据链接，缺少互动数据时留空。公众号仅接受 Fun AI Everyday。没有值得验证的灵感时，提交 `"idea": null`，并在 `coverage_notes` 写明覆盖情况。
 
 本机将文件放入 inbox 顶层后运行 `npm run validate:inbox` 和 `npm run import:inbox`。校验失败时按终端中的文件及字段提示修正。导入会将文件移入 processed，相同 ID 保留原有判断。提交整个 `data/` 目录可同步 Markdown、信号和归档。也可直接用 Obsidian 打开。
 

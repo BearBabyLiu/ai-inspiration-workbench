@@ -1,53 +1,137 @@
 {
   "schema_version": "1.0",
-  "example": true,
   "date": "2026-11-28",
   "timezone": "Asia/Shanghai",
-  "window": "2026-11-28 示例观察窗口",
-  "coverage_notes": "示例投递。来源日期为示例查阅日，链接供核对能力判断。",
+  "window": "综合 2026-10-26 至 2026-11-27 已完成的检索，于 2026-11-28（北京时间）生成当日灵感。本轮没有做 11 月 28 日的新扫描。",
+  "coverage_notes": "信号来自 11 月 25 日用 last30days 做的 30 天专题（实际可用源为 Hacker News、X 公开搜索、GitHub 和官方页面），以及 11 月 26 日、27 日的每日速览（Hacker News、X、GitHub、官方博客/文档和科技媒体）。未覆盖 Reddit 一手讨论、YouTube、TikTok、Product Hunt 一手榜单，也尚未纳入已选定的微信公众号「Fun AI Everyday」原文。下列互动数都是当时读取的快照，之后会变动。",
   "idea": {
-    "id": "2026-11-28-field-notes",
-    "title": "让巡检照片，变成可复核的交接单",
-    "one_liner": "把散落在工作群里的现场照片，整理成下一班能逐项核对的交接单。",
-    "who": "带队巡查多个门店的区域督导，以及接手晚班的店长。",
-    "pain": "照片和语音按发送时间堆在群里，晚班很难知道哪个货架还要复查。",
-    "why_now": "视觉模型可以同时读取图像和文字指令，先由人确认位置和问题，再交给下一班。",
+    "id": "2026-11-28-permission-ledger",
+    "title": "给办事 agent 一本可复核的许可账本",
+    "one_liner": "把邮件、改约、退款这类代办，变成一份人能看懂、能叫停、能事后对账的许可和动作记录。",
+    "who": "已经把工作邮箱或日历交给 AI 助手的小团队负责人，尤其是客服、运营和行政里那些反复代写邮件、改会议或追退款的人。",
+    "pain": "通用办事代理要么许可弹窗多到让人放弃，要么被商家或航司直接拒绝；即便接上了官方接口，用户也往往说不清这次到底授权了哪几步。出错之后，通常没有一份能对照原始邮件或日历事件的动作账本。",
+    "why_now": "过去一个月里，消费级办事代理、支付助手和官方办公接口同时把权限边界推到了台前。Google 已在 11 月 24 日把 Gmail 和 Calendar 的 MCP 标为正式可用，而且官方工具列表能搜、能读、能写草稿，却不能直接发信。现在缺的不是再接一个应用，而是把「可做、不可做、做了什么」做成用户每天能打开的产品。",
     "capabilities_now": [
-      "从清晰的现场照片提取可见文字，按指定字段整理观察记录。"
+      "官方 Gmail MCP 已可搜索、阅读邮件并创建草稿、管理标签，敏感操作走表单确认；文档列出的工具里没有直接发送。",
+      "现有模型可以把拟定动作写成人类可读的步骤清单，供人在发送前复核。"
     ],
     "capabilities_6mo": [
-      "如果跨图定位更可靠，同一处问题的前后照片或能自动配对。"
+      "若更多办公和支付接口把禁止项和标准失败码稳定暴露出来，许可账本才有可能自动覆盖改约、退款和订票，而不是只做邮件草稿。"
     ],
-    "validation": "请两家门店各提供五组获准使用的巡检照片。对照人工交接单，记录漏项和店长修改耗时。",
-    "kill_criteria": "若店长逐条核对比直接填写更慢，或关键漏项无法被复核发现，就停止试点。",
+    "validation": "选一个真实团队的邮件工作流，只做「写好回复草稿并排队待人工发送」，不得自动发信。用官方 Gmail MCP 或等价的只读加草稿接口跑 10 个真实任务，记录完成率、中途接管次数、是否出现未确认发送，以及负责人能否在 30 秒内从账本看懂本次许可范围和每一步动作。对照把完整邮箱权限直接交给通用 agent 的做法。",
+    "kill_criteria": "若 10 个任务中出现一次未经确认的发送或改约，或查看账本比亲手处理更慢，或超过一半任务因平台或商家拒绝而无法闭环，就停止这个切口。",
     "tags": [
-      "视觉理解",
-      "零售运营",
+      "权限与审计",
+      "Agent 工作流",
       "人机协作"
     ],
-    "body_markdown": "先限定一种空间和一类问题，例如饮料货架的缺货。每一条待办保留原图编号，让晚班能回到证据。\n\n**待验证假设**是店长愿意核对一份短清单。现有文档支持图像输入，实际门店的识别质量仍需现场测量。",
+    "body_markdown": "这条灵感不是要再做一个「什么都能代办」的通用助手。它只做一件事：在 agent 触达真实账户之前，先给出一份人能读懂的许可范围；每一步动作都留下可回到原始邮件或事件的记录；发送、改约、付款这类不可逆操作默认留在人这边。\n\n**已核验的事实是：** Meta Muse 在英国上线后的手测，反复碰到许可请求、商家拒绝和授权不适；United Airlines 禁止 AI agent 代订机票的讨论在 11 月中旬非常密集；Versine 让助手发起转账后，社区立刻问错付怎么追回；Claude 把 Artifacts 装成桌面应用且不预先审查权限；Google Workspace 的官方 Gmail MCP 则把「能写草稿、不能直接发信」写成了产品规格。\n\n**待验证的假设是：** 一份 30 秒能看懂的许可账本，会比反复弹窗或一次性交出全部邮箱权限更让人愿意继续用。半年能力预测是赌注，不是承诺——只有当更多平台提供稳定的禁止项和失败码时，这个账本才值得从邮件草稿扩到改约和退款。",
     "sources": [
       {
-        "platform": "OpenAI",
-        "title": "Images and vision · 图像输入指南",
-        "url": "https://platform.openai.com/docs/guides/images-vision",
-        "date": "2026-11-28"
+        "platform": "Google",
+        "title": "Configure MCP servers in Google Workspace",
+        "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+        "date": "2026-11-24"
+      },
+      {
+        "platform": "Google",
+        "title": "Gmail API：Configure the Gmail MCP server",
+        "url": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+        "date": "2026-11-24"
+      },
+      {
+        "platform": "Hacker News",
+        "title": "Google Workspace MCP servers 讨论",
+        "url": "https://news.ycombinator.com/item?id=50653477",
+        "date": "2026-11-26",
+        "metrics": "2026-11-27 08:36–08:45（北京时间）读取：217 分，193 条评论"
+      },
+      {
+        "platform": "Hacker News",
+        "title": "United Airlines 禁止 AI agent 代订机票的讨论",
+        "url": "https://news.ycombinator.com/item?id=50458900",
+        "date": "2026-11-11",
+        "metrics": "11 月 25 日专题检索记录：684 分，700 条评论"
+      },
+      {
+        "platform": "Meta",
+        "title": "Introducing Muse in the UK",
+        "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+        "date": "2026-11-24"
+      },
+      {
+        "platform": "X",
+        "title": "Muse 英国上线官方帖",
+        "url": "https://x.com/Muse/status/2125111851654815995",
+        "date": "2026-11-24",
+        "metrics": "11 月 25 日检索读取：1730 次喜欢，150 次转发，159 条回复，76 次引用"
+      },
+      {
+        "platform": "BBC",
+        "title": "BBC 对 Muse 的手测报道",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o",
+        "date": "2026-11-24"
+      },
+      {
+        "platform": "Hacker News",
+        "title": "Launch HN: Versine",
+        "url": "https://news.ycombinator.com/item?id=50634426",
+        "date": "2026-11-25",
+        "metrics": "11 月 26 日傍晚读取：106 分，105 条评论"
+      },
+      {
+        "platform": "Anthropic",
+        "title": "Claude Install as app",
+        "url": "https://claude.com/resources/articles/install-as-app",
+        "date": "2026-11-25"
       }
     ]
   },
   "signals": [
     {
-      "platform": "OpenAI",
-      "title": "Images and vision · 图像输入指南",
-      "url": "https://platform.openai.com/docs/guides/images-vision",
-      "date": "2026-11-28",
-      "summary": "OpenAI 的图像输入指南介绍了视觉模型分析图片的方式和限制。"
+      "platform": "Google",
+      "title": "Gmail / Calendar 等 Workspace MCP 正式可用",
+      "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "date": "2026-11-24",
+      "summary": "官方发布说明将 Gmail、Chat、Calendar 的 MCP 标为 2026-11-24 正式可用。Gmail 工具列表包括搜索、阅读、创建草稿和管理标签，未见直接发送邮件工具；敏感操作走表单确认。HN 讨论于 11 月 26 日 17:44（北京时间）出现，2026-11-27 早读取为 217 分、193 条评论。"
+    },
+    {
+      "platform": "Meta",
+      "title": "Muse 登陆英国，消费级办事代理的授权瓶颈暴露得更清楚",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "date": "2026-11-24",
+      "summary": "Muse 并非全新品类，但 11 月 24 日登陆英国是窗口内的新进展。官方强调先问再行动，且不能看密码和卡号。BBC 手测写到许可请求频繁、部分商家拒绝接入、以及把邮箱和日历交给它时的不适。官方上线帖在 11 月 25 日读取时有 1730 次喜欢。"
+    },
+    {
+      "platform": "Hacker News",
+      "title": "航司拒绝 AI agent 代订，是约束信号而不是新产品",
+      "url": "https://news.ycombinator.com/item?id=50458900",
+      "date": "2026-11-11",
+      "summary": "United Airlines 禁止 AI agent 代订机票的讨论于 11 月 11 日出现在 Hacker News，专题检索记录为 684 分、700 条评论。它说明办事代理的瓶颈已经从「会不会聊天」转到「对方接不接、出错谁负责」。"
+    },
+    {
+      "platform": "Hacker News",
+      "title": "Versine：助手可以发起转账后，社区立刻追问错付怎么追回",
+      "url": "https://news.ycombinator.com/item?id=50634426",
+      "date": "2026-11-25",
+      "summary": "YC F26 项目 Versine 让现有 AI 助手通过 MCP 发起或请求转账，新对象和大额需 passkey 批准。11 月 25 日的 Launch HN 在 11 月 26 日傍晚读取时为 106 分、105 条评论，焦点转向错付撤销和未领取资金如何处理。"
+    },
+    {
+      "platform": "Anthropic",
+      "title": "Claude 把 Artifacts 装成桌面应用，并不预先审查权限",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "date": "2026-11-25",
+      "summary": "Claude 的测试功能允许把 Artifacts 安装成 Mac/Windows 独立应用，并可按需开启通知、快捷键或计算机访问权限。The Verge 于 11 月 25 日报道；官方明确不会预先审查这些应用，把权限判断留给用户。"
     }
   ],
   "capabilities": {
-    "image": {
-      "now": "从清晰的现场照片提取可见文字，按指定字段整理观察记录。",
-      "forecast_6mo": "如果跨图定位更可靠，同一处问题的前后照片或能自动配对。"
+    "agent": {
+      "now": "官方办公接口已经允许 agent 搜索、阅读和撰写草稿，并把发送等不可逆操作留在需确认的一侧；模型也能把动作写成可供人复核的步骤。",
+      "forecast_6mo": "如果更多应用把禁止项和标准失败码稳定暴露出来，才有可能把许可账本从邮件草稿扩展到改约、退款和订票。这是赌注，不是承诺。"
+    },
+    "text": {
+      "now": "现有文本模型可以把授权范围、拟议步骤和失败原因写成简短、可对照原文的说明。",
+      "forecast_6mo": "若跨应用的动作记录能自动对齐到同一套失败码，账本或能减少人工转述；这一步仍待验证。"
     }
   },
   "principles_update": null
