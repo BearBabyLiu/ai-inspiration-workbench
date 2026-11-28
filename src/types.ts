@@ -19,6 +19,9 @@ export type Idea = {
   title: string
   one_liner: string
   who: string
+  why_generated?: string
+  advantages?: string | string[]
+  problem?: string
   pain: string
   why_now: string
   capabilities_now: string[]

@@ -54,6 +54,14 @@ function ideaFields(value, name) {
   for (const key of ['title', 'one_liner', 'who', 'pain', 'why_now', 'validation', 'kill_criteria', 'body_markdown']) {
     result[key] = string(value[key], name + '.' + key)
   }
+  for (const key of ['why_generated', 'problem']) {
+    if (value[key] !== undefined) result[key] = string(value[key], name + '.' + key)
+  }
+  if (value.advantages !== undefined) {
+    result.advantages = Array.isArray(value.advantages)
+      ? list(value.advantages, name + '.advantages', string)
+      : string(value.advantages, name + '.advantages')
+  }
   for (const key of ['tags', 'capabilities_now', 'capabilities_6mo']) {
     result[key] = list(value[key], name + '.' + key, string)
   }

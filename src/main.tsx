@@ -135,6 +135,32 @@ function SectionHead({
     </div>
   )
 }
+function IdeaFacts({ fields, className }: {
+  fields: ReadonlyArray<readonly [string, string | string[] | undefined]>
+  className: string
+}) {
+  return (
+    <dl className={className}>
+      {fields.filter(([, value]) => value?.length).map(([k, v]) => (
+        <div key={k}>
+          <dt>{k}</dt>
+          <dd>
+            {typeof v === 'string' ? (
+              v
+            ) : (
+              <ul>
+                {v?.map((p, i) => (
+                  <li key={i}>{p}</li>
+                ))}
+              </ul>
+            )}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
 function Hero({
   idea,
   detail = false,
@@ -159,6 +185,11 @@ function Hero({
         </div>
         <h2>{idea.title}</h2>
         <p>{idea.one_liner}</p>
+        <IdeaFacts className="judgments" fields={[
+          ['为什么生成这个灵感', idea.why_generated],
+          ['产品优势', idea.advantages],
+          ['主要解决什么问题', idea.problem ?? idea.pain],
+        ]} />
         <div className="tags">
           {idea.tags.map((tag) => (
             <span key={tag}># {tag}</span>
@@ -467,7 +498,7 @@ function Research({
 }) {
   const fields = [
     ['服务谁', idea.who],
-    ['核心痛点', idea.pain],
+    ['核心痛点', idea.problem && idea.problem.trim() !== idea.pain.trim() ? idea.pain : undefined],
     ['为什么是现在', idea.why_now],
     ['当前模型能力', idea.capabilities_now],
     ['半年赌注 · 预测', idea.capabilities_6mo],
@@ -479,24 +510,7 @@ function Research({
       <div className="detail-grid">
         <section>
           <SectionHead title="研究判断" icon={<Compass />} />
-          <dl className="facts">
-            {fields.map(([k, v]) => (
-              <div key={k}>
-                <dt>{k}</dt>
-                <dd>
-                  {typeof v === 'string' ? (
-                    v
-                  ) : (
-                    <ul>
-                      {v.map((p, i) => (
-                        <li key={i}>{p}</li>
-                      ))}
-                    </ul>
-                  )}
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <IdeaFacts fields={fields} className="facts" />
           {idea.body_markdown && <Markdown>{idea.body_markdown}</Markdown>}
         </section>
         <aside>
