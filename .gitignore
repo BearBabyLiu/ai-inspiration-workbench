@@ -1,0 +1,13 @@
+node_modules/
+dist/
+public/content.json
+*.local
+.env*
+!.env.example
+
+# local tool / session artifacts
+.specstory/
+.agents/
+.aws/
+.codex/
+CODEX-PROMPT.md
