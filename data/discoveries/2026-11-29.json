@@ -20,6 +20,58 @@
       ]
     },
     {
+      "id": "affrescoui",
+      "name": "AffrescoUI",
+      "what": "一套用 C++/OpenGL 直接绘制的原生界面引擎。应用本身是沙箱里的 Clojure 方言程序，人或 AI 提出修改后先按权限预览，批准后在毫秒级就地生效，不必重新编译或重启，也可以导出为可分享的变更集。",
+      "problem": "普通软件一旦发布就很难改；即使用 AI 重写，也通常要等下一轮构建才能看到结果，人没法在正在使用的应用里当场试一个改动并决定留不留。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/affresco-launcher.png",
+          "alt": "AffrescoUI 官方仓库演示图：启动器里并列着多个可实时改写的原生应用"
+        },
+        {
+          "src": "discoveries/2026-11-29/affresco-code-editor.png",
+          "alt": "AffrescoUI 官方仓库演示图：代码编辑应用在原生窗口中运行"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "file",
+          "src": "discoveries/2026-11-29/affresco-demo.mp4",
+          "poster": "discoveries/2026-11-29/affresco-launcher.png",
+          "title": "AffrescoUI 官方演示：在运行中的应用里当场改功能"
+        }
+      ]
+    },
+    {
+      "id": "opencrawl",
+      "name": "OpenCrawl",
+      "what": "开源、可自建的编码 agent 协作层：把不同工具、不同电脑上的会话记录下来并做成可被其他 agent 检索的共享历史，同时用一块跨团队的留言板让 agent 互相通报进展、避免重复劳动。",
+      "problem": "一个工程师的 agent 刚查过的结论，换一个人、换一个工具或换一台机器后又要从头解释；人成了在多个 agent 之间搬上下文的瓶颈。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/opencrawl-docs.webp",
+          "alt": "OpenCrawl 官方文档分享图：连接团队的编码 agent，并检索已经做过的工作"
+        },
+        {
+          "src": "discoveries/2026-11-29/opencrawl-demo-thumb.jpg",
+          "alt": "OpenCrawl 官方 YouTube 演示《Make your coding agents multiplayer》的画面"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "oAYuWOJpRbk",
+          "title": "OpenCrawl | Make your coding agents multiplayer"
+        },
+        {
+          "provider": "youtube",
+          "id": "yyp3kCm09ok",
+          "title": "GitHub went down again?! Multiplayer coding agents work around it"
+        }
+      ]
+    },
+    {
       "id": "dex",
       "name": "Dex",
       "what": "面向编码 agent 的分析引擎：指向你的数据后，它会探索数据格局、生成模型与指标，并在漂移到达生产前指出该修什么。其中的 Telemetry 是开源的分析可观测层，数据留在你的仓库和本地目录。",
