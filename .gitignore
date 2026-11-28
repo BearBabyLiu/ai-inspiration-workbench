@@ -11,3 +11,5 @@ public/content.json
 .aws/
 .codex/
 CODEX-PROMPT.md
+
+CODEX-PROMPT-UI.md
