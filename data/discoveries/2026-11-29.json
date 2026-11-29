@@ -4,118 +4,94 @@
   "title": "今天发现的好产品",
   "products": [
     {
-      "id": "call-nara",
-      "name": "Call Nara",
-      "what": "给 iPhone 用的语音陪伴应用。点一下就能开口说话，不必打字或翻菜单。可以聊天、放音乐和电影、朗读经文，也可以和家人一起添加照片，听它读出照片说明并聊这些回忆。它按老年人的使用习惯来设计，但谁都可以用。",
-      "problem": "家里老人或独自生活的人，常常只是想找个人说说话、一起看看旧照片，却很难使用需要打字和多层菜单的应用。",
+      "id": "karpo",
+      "name": "Karpo",
+      "what": "说一句今晚想要的感觉，它会帮你找出附近能去吃饭、看演出或出门玩的安排。",
+      "problem": "想出门玩时，常常要在好几个应用里来回翻，还是不知道今晚到底去哪儿。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/callnara-poster.jpg",
-          "alt": "Call Nara 官方演示封面：在手机上点一下就能开始说话"
+          "src": "discoveries/2026-11-29/karpo-og.jpg",
+          "alt": "Karpo 官网配图：按心情找出今晚的安排"
         }
       ],
       "videos": [
         {
           "provider": "file",
-          "src": "discoveries/2026-11-29/call-nara.mp4",
-          "poster": "discoveries/2026-11-29/callnara-poster.jpg",
-          "title": "Call Nara 官方演示"
+          "src": "discoveries/2026-11-29/karpo-proof.mp4",
+          "poster": "discoveries/2026-11-29/karpo-proof-poster.webp",
+          "title": "Karpo 官网演示：按心情找出今晚可去的地方"
         }
       ]
     },
     {
       "id": "deardarling",
       "name": "DearDarling",
-      "what": "只给两个人用的情侣聊天工具，可在浏览器里使用。两个人用邀请码连上后，可以发文字和照片；每天你们的对话会变成一页「我们的故事」。小助手 Pip 只在你主动请求时给一个建议，也可以在聊天里玩小游戏，但不会代替你写信。",
-      "problem": "情侣想有一个只属于两个人的聊天空间，并把日常对话慢慢留成共同的故事，而不想让一个 AI 替自己说话或站队。",
+      "what": "只给两个人用的情侣聊天。每天的对话会变成「我们的故事」，小助手只在你开口时给一个建议，不替你写信。",
+      "problem": "恋爱里的聊天记录散落在普通聊天软件里，想回头看「我们的故事」时往往找不到，也不想让一个机器人替自己说话。",
       "images": [
         {
           "src": "discoveries/2026-11-29/deardarling-og.png",
-          "alt": "DearDarling 官网封面：只留给两个人的小小信使，以及共同好友 Pip"
+          "alt": "DearDarling 官网配图：只给两个人用的聊天"
         }
       ]
     },
     {
-      "id": "clary",
-      "name": "Clary",
-      "what": "iPhone 通知应用。家人通过一条链接录大约 20 秒的声音并同意后，Clary 可以在你的手机上用对方的声音朗读消息。通知会在到达时被保存，之后也能再找到。用对方声音播放需要付费，保存和整理通知可以免费使用。",
-      "problem": "重要消息常常混在一堆通知里，而且只是冷冰冰的文字；想听见家人说话时，对方又未必能立刻回你。",
+      "id": "yoroll",
+      "name": "Yoroll",
+      "what": "用一段故事、几张图或一段视频，做成可以自己选下一步的小游戏，不用学游戏引擎。",
+      "problem": "有一个故事或几张图时，普通人很难把它做成能玩的东西，通常只能做成视频或幻灯片。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/clary-og.jpg",
-          "alt": "Clary 官网封面：用家人的声音朗读通知"
-        },
-        {
-          "src": "discoveries/2026-11-29/clary-inbox.webp",
-          "alt": "Clary 收件箱界面，按联系人整理通知"
-        },
-        {
-          "src": "discoveries/2026-11-29/clary-mom-playing.webp",
-          "alt": "Clary 正在用妈妈的声音朗读一条消息"
+          "src": "discoveries/2026-11-29/yoroll-game.jpg",
+          "alt": "Yoroll 官网配图：由故事生成的可玩游戏画面"
         }
       ]
     },
     {
-      "id": "slay-camera",
-      "name": "slay",
-      "what": "iPhone 拍照应用。打开相机就能看到 14 种构图提示叠在取景框上，比如三分法或三角形构图。应用会在手机上跟踪你要拍的人，对齐时会提示锁定，然后直接拍照。它还带有滤镜，不必拍完再重新裁切和构图。",
-      "problem": "很多人用手机拍照时不知道人该站在哪里、画面该怎么摆，拍完只能靠裁切补救，当时已经错过合适的角度。",
+      "id": "flic-cue",
+      "name": "Flic Cue",
+      "what": "一枚按住就能说话的按钮。松开后，它会把你说的话放进购物清单、提醒或日历；麦克风只在按住时打开。这是众筹产品，新闻稿写明预计 2027 年 2 月向支持者发货，不是现在的商店现货。同一品牌还有用来控制灯和音乐的智能家居按钮。",
+      "problem": "洗手、做饭或手头占着时，不想掏出手机，但又希望随口记下要买的东西或明天的安排。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/slay-hero.webp",
-          "alt": "slay 取景界面：构图提示叠在实时画面上"
+          "src": "discoveries/2026-11-29/flic-cue-product.jpg",
+          "alt": "Flic Cue 官方新闻配图：白色的按住说话按钮"
         },
         {
-          "src": "discoveries/2026-11-29/slay-guide.webp",
-          "alt": "slay 的一种构图引导示意"
+          "src": "discoveries/2026-11-29/flic-cue-og.jpg",
+          "alt": "Flic Cue 官网配图"
         }
       ]
     },
     {
-      "id": "chickytutor",
-      "name": "ChickyTutor",
-      "what": "AI 口语练习应用，可在 iPhone、iPad、网页和 Android 上使用。选定语言和程度后，对着它说今天用得上的句子，比如自我介绍、点餐或旅行问路。它会只指出一处值得改的地方，让你马上再试一遍，而不是把练习变成考试。",
-      "problem": "很多人认识单词，却很少有机会放心开口说。传统习题只能打字，等到真的跟人说话时仍然紧张。",
+      "id": "magic-wonders",
+      "name": "Magic Wonders Wand One",
+      "what": "一根可以挥一挥的魔杖。能和朋友对战，也可以用来开关家里的灯和音乐，官网写明支持 Alexa 和 IFTTT。众筹已于 2026 年 11 月 26 日结束并达到目标，目前还不是商店现货。",
+      "problem": "智能家居常常要打开好几个应用或对着音箱喊，家里想一起玩的时候，也缺少一个手上就能玩的东西。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/chickytutor-social.png",
-          "alt": "ChickyTutor 官网介绍：对着它开口练习一门新语言"
-        },
-        {
-          "src": "discoveries/2026-11-29/chickytutor-lesson.webp",
-          "alt": "ChickyTutor 手机课程画面：正在进行口语对话"
-        },
-        {
-          "src": "discoveries/2026-11-29/chickytutor-home.webp",
-          "alt": "ChickyTutor 手机首页，可选择语言和练习方式"
+          "src": "discoveries/2026-11-29/magic-wonders-og.jpg",
+          "alt": "Magic Wonders Wand One 官网配图"
         }
       ],
       "videos": [
         {
           "provider": "file",
-          "src": "discoveries/2026-11-29/chickytutor-demo.mp4",
-          "poster": "discoveries/2026-11-29/chickytutor-demo-poster.jpg",
-          "title": "ChickyTutor 开口练习演示"
+          "src": "discoveries/2026-11-29/magic-wonders-smarthub.mp4",
+          "poster": "discoveries/2026-11-29/magic-wonders-smarthub-poster.webp",
+          "title": "Magic Wonders 官网演示：用魔杖控制家里的设备"
         }
       ]
     },
     {
-      "id": "tripmojo",
-      "name": "Tripmojo",
-      "what": "给普通旅行者用的行程应用。把订票邮件导入后，它会把机票、酒店和门票收进同一个行程。家人或朋友可以在群聊里问 Mojo、投票决定去哪，出行当天它会尝试办理值机、保存登机牌，并提醒延误。也可以记花销、分账。有 iOS 和 Android 版本。",
-      "problem": "一次出行的机票、酒店、门票和群消息常常散落在邮箱和聊天里，临出发时很难看清今天要去哪、几点出发，以及谁已经值机。",
+      "id": "slay",
+      "name": "slay",
+      "what": "拍照时在取景框上叠构图提示，对齐后直接拍。",
+      "problem": "很多人知道构图很重要，但拍照时不知道手往哪放、人往哪站，拍完再修也补不回那一下。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/tripmojo-og.png",
-          "alt": "Tripmojo 官网封面：规划、预订并完成一次出行"
-        },
-        {
-          "src": "discoveries/2026-11-29/tripmojo-chat.webp",
-          "alt": "在行程群聊里向 Mojo 询问景点并得到建议"
-        },
-        {
-          "src": "discoveries/2026-11-29/tripmojo-arrival.webp",
-          "alt": "Tripmojo 把机票、酒店和门票收进同一页行程"
+          "src": "discoveries/2026-11-29/slay-hero.webp",
+          "alt": "slay 官网配图：取景框上的构图提示"
         }
       ]
     }

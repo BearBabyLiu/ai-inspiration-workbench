@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "window": "2026-11-22 至 2026-11-29（Asia/Shanghai）。今日为周日。",
+  "coverage_notes": "本轮检索读了正文，不只看标题。微信公众号仍只限 Fun AI Everyday：公开列表在 https://www.jintiankansha.com/column/gvY5V907Ee ，列表页没有文章直链，/pub 需要登录，因此没有非官方抓取微信正文。能读到的正文来自人人都是产品经理网站、作者张艾拉、文中注明「公众号：Fun AI Everyday」的公开转载。已读：2026-11-27《我在今年的 Product Hunt 热门产品里，挑了6个有意思的 AI 产品》（https://www.woshipm.com/chuangye/6501638.html，含 Yoroll、Asmi、Bond、Tamekoshi、YouArt Desktop、Clueso MCP）；2026-11-25《只管吃喝玩乐的 AI》Karpo（https://www.woshipm.com/chuangye/6498461.html，并打开 Karpo 官网 https://app.karpo.ai/）；2026-11-26《PH 最火产品几个月后》（https://www.woshipm.com/chuangye/6500177.html，Brila / Rork Max / Kilo Code / Fundraisly）；2026-11-26 四家湾区公司（https://www.woshipm.com/chuangye/6500817.html，Sierra / Harvey / Abridge / Glean，均为企业向）；2026-11-25 Fish Audio（https://www.woshipm.com/chuangye/6499230.html）；2026-11-15 Nirva AI 项链（https://www.woshipm.com/chuangye/6493062.html，并打开 https://www.nirva.life/）。列表里「不想接陌生电话」未能找到可核验的 Fun AI Everyday 正文转载；检索到的豆包手机文章作者是硅星人Pro，不能当作该公众号正文，故不补猜、不引用。这些公众号文章只作信号，没有改写成今日灵感。\n\n窗口内最热、且一眼能懂的生活/娱乐痛点，是 2026-11-28 Hacker News「Audible removes download option for purchased audiobooks」（本轮 2026-11-29 上午读取为 1085 分、428 条评论）。已读完讨论指向的 Consumer Rights Wiki 正文，并抽读了帖子下多条高赞评论。按钮下线本身在 2026 年 8 月就有报道，高热讨论出现在本窗口，故按「事件可在窗口前、热度须在窗口内」收录。本轮尝试打开 Audible 美国站条款和「如何下载」帮助页，当前网络会被重定向到 audible.com.br，未能直接核对这些美站官方页面的原文；相关条款和帮助表述以已读完的 Wiki 正文及其引用为准，不假装读过官方美站原文。Good e-Reader 原始报道的一个猜测链接返回 404，故不把该原文当作已读。租客因物业 AI 邮件承诺被驱逐的讨论仍然存在（本轮仍为 220 分、179 条评论），但热度明显低于 Audible 这条，且不宜把已清空的「先对通知原文」换皮重写，故只作信号、不作为今日灵感。另读了 2026-11-27 InfoHawk 关于购物网站结账页信用卡侧录的报道及对应 HN 讨论（609 分、358 条评论）：痛点真实，但更偏安全对抗，今天没有把它做成给普通人一看就懂、且半年能力能诚实支撑的创业灵感。\n\n官方模型博客在 11 月 27–29 日窗口内未见新的旗舰模型稿（OpenAI News 可见日期到 11 月 24 日；Anthropic 置顶仍可见约 11 月 9 日的 Fable / Mythos；Gemini Omni 1.2 Flash 为 11 月 5 日）。今天是周日，Product Hunt 暂无上新。GitHub 近一周热门几乎都是开发者工具，不进入产品卡。Reddit 热帖接口返回 403，TikTok 未覆盖，Midjourney 更新页曾 403。X 上与驱逐事件相关的公开帖互动很低，不能写成 X 热搜；中文 X 趋势与全球列表相同，不当作中国单独榜单。\n\n今日产品卡是重新组成的混合发现，用于借鉴，不是今日灵感本身：Karpo（生活）、DearDarling（社交）、Yoroll（游戏）、Flic Cue（硬件）、Magic Wonders Wand One（智能家居）、slay（应用）。未把 Yoroll、Karpo 或其他卡片改写成灵感；也不认为把它们换个场景或组合起来，就能回答「已购内容突然更难官方留下」这个痛点。丢掉的包括：此前专业向产品；上一轮偏生活服务的 Call Nara、Clary、ChickyTutor、Tripmojo（DearDarling 与 slay 经官网复核后留在新的混合组合里）；Bond、YouArt Desktop、Clueso MCP、Kilo Code、Fundraisly、Brila（偏商家建站）、Rork Max（偏应用生成器）、Sierra / Harvey / Abridge / Glean；Asmi 官网能打开，但本轮只拿到很薄的页面壳和标志图，媒体和正文不足以做一张可核验的产品卡；Nirva 官网可打开，但主要是预购邮件名单，未放入卡片；Willo 已看官网，游戏类已有 Yoroll；Magic Wonders 的 Kickstarter 已于 2026-11-26 结束并达到 30,000 美元目标（页面显示 31,895 美元、48 位支持者），官网仍写着众筹进行中，卡片以 Kickstarter 为准并写明尚未零售开售，不编造热度。Flic Cue 按新闻稿写为预计 2027 年 2 月向支持者发货的众筹硬件，不把 MCP 或编程代理当作大众向卖点。所有上卡图片和视频均在导入前用 HTTP 200 和真实文件类型核验。",
+  "idea": {
+    "id": "2026-11-29-keep-what-you-bought",
+    "title": "先看清买过的书还能不能留下",
+    "one_liner": "你花钱买下的有声书，网站可能不再让你直接下载成电脑文件，常常只能联网在线听。先对照官方说明、条款和你的书库，用白话说清：还能用哪些官方方式听或下载，以及宣传语和条款是不是一回事。家人也可以一起看。这不是盗版下载器，也不替平台改规则。",
+    "who": "给自己或家人买过有声书、电子书或课程，开车、出差或给孩子听故事时希望还能离线听的普通人。不是版权平台的后台，也不是帮人绕过保护措施的工具。",
+    "pain": "花了钱，满以为内容能留下，平台却可以收回网站上的直接下载，宣传语还可能写着永远属于你。等发现电脑上很难留下官方文件，旅行或没网时就听不了。条款和帮助页又长又会改，自己读很容易把广告语当成权利，或漏掉「只能在某类设备上下载」。",
+    "why_now": "2026-11-28，Hacker News 出现「Audible 取消已购有声书的网站下载入口」的讨论，本轮在 2026-11-29 上午读取为 1085 分、428 条评论，是窗口内最热、也最容易一眼看懂的生活和娱乐痛点。按钮下线本身在 2026 年 8 月就有报道，但可核验的高热讨论出现在本窗口。已读完的 Wiki 正文写明：购买被定义为许可证；帮助页写 credit 或信用卡购买的书「yours to keep」；2026-11-02 版条款不再包含较早版本里「购买后请尽快下载」「不保证可再次下载」的句子。今天聊天助手已经能摘要条款，但容易把宣传语说成权利，或说错还剩哪条官方途径。更稳的引用和对照，仍是半年后的预测，不是已经实现的事实。",
+    "why_generated": "窗口内最可核验、也最一眼能懂的高热生活痛点，是人们已经花钱买下的有声书，突然更难留下官方文件（Hacker News 在 2026-11-29 上午读取为 1085 分、428 条评论）。我读完讨论所指向的 Consumer Rights Wiki 正文后看到：美国网站不再提供把已购有声书直接下载成电脑文件；帮助说明把电脑下载收窄到 Windows 上的 AudibleSync，且不能批量、只能转到特定播放器；同时宣传或帮助里会出现「yours to keep」，条款则把购买定义为许可证，2026-11-02 版还删去了较早文本里「尽快下载」「不保证可再次下载」这类句子。今天通用聊天已经能摘要条款，但容易把宣传语当成权利，或说错还剩哪些官方途径，说错比不说更危险。所以今天值得做的创业想法，不是再做一个听书应用，也不是提供非官方下载，而是先把官方说明、条款和书库用白话对清楚。更稳的长文引用和对照，是对未来约半年的预测，还不能写成已经实现。现成的消费级产品只作为可借鉴的发现，没有把其中任何一个改写成今日灵感；我也不认为把 Yoroll 或 Karpo 换个场景、或把它们组合起来，就能回答这个痛点。",
+    "advantages": [
+      "只做一件事：先看清你买过的内容还剩下哪些官方用法，普通人一看就懂。",
+      "把宣传语、条款和帮助页里的设备限制放在一起对照，而不是再给一句「应该还在」。",
+      "明确不去提供非官方下载，避免把风险当成解决方案。",
+      "同一份说明可以给家人一起看，方便决定要不要改用官方应用，或出差前还能不能留下官方离线方式。",
+      "今天就能用现有的文档问答做小试验；更稳的引用按半年预测保留，不写成已经能交付。"
+    ],
+    "problem": "人们已经付钱买下的有声书和电子书，平台可以收回直接下载，宣传语和条款又常常对不上，普通人很难在事情变糟前看清自己还剩下什么。",
+    "capabilities_now": [
+      "可以把官方帮助页或条款转成白话摘要，并回答「还能不能下载」这类问题",
+      "还不能保证每一条引用都对得上原文，也容易把「永远属于你」说成已经确认的权利",
+      "不能替你绕过保护措施，也不应建议非官方下载工具"
+    ],
+    "capabilities_6mo": [
+      "预测 / 赌注：更稳地引用正在改动的帮助页和条款，并能对照书库截图，标出还剩下哪些官方听法和下载途径",
+      "预测 / 赌注：会有更多平台收紧已购内容的下载入口，漏看条款的风险也可能更高。不能写成引用错误已经消失，更不能写成可以合法重建被收回的文件"
+    ],
+    "validation": "本周找 15 位买过有声书或电子书的人，只使用官方帮助页、条款和书库截图（不使用非官方下载工具）。记录四件事：白话说明是否说对还剩哪些官方收听或下载途径；是否把「yours to keep」一类宣传或帮助语句和许可证条款区分开；是否出现建议绕过保护措施的话；听完后，对方是否还愿意把同一份说明交给家人看。",
+    "kill_criteria": "若超过半数把仍可用的官方途径说错；或把宣传语说成已确认的永久权利；或建议使用非官方方式绕过保护措施。出现任一情况即停掉。",
+    "tags": [
+      "consumer",
+      "entertainment",
+      "life",
+      "family"
+    ],
+    "body_markdown": "这不是再做一个听书应用，也不是帮人把已经买过的书从平台里非官方地拷出来。它只做一件普通人立刻能懂的事：先把官方说明、条款和你的书库拿出来，用白话讲清你还剩下哪些官方听法和下载途径，并标出宣传语跟条款不一致的地方。\n\n## 今天能看见的事实\n\n2026-11-28，Hacker News 出现并迅速升温的讨论是：Audible 美国网站不再让人把已经买下的有声书直接下载成电脑文件。本轮在 2026-11-29 上午再次读取该帖，热度为 1085 分、428 条评论。这是本窗口里最热、也最容易一眼看懂的生活和娱乐痛点。按钮下线本身在 2026 年 8 月就有报道，但可核验的高热讨论出现在本窗口；按规则，事件可以发生在窗口之前，热度必须以窗口内的讨论为准。\n\n讨论指向的 Consumer Rights Wiki 正文写得更具体：在美国网站上，已购有声书常常只能通过联网的 Cloud Player 在线听；帮助说明把电脑下载收窄到 Windows 10 和 11 上的 AudibleSync，且不能批量下载，下下来的文件还只能转到兼容的 MP3 播放器或无障碍设备。帮助或宣传里会出现「yours to keep」这样的句子；条款则把购买定义为许可证。较早版本的条款里还有「购买后请尽快下载」，并写明平台「不一定保证」可以再次下载；2026-11-02 版不再包含这些句子。本轮尝试直接打开 Audible 美国站的条款和帮助页，当前网络会被重定向到巴西站点，所以这些表述以已读完的 Wiki 正文及其引用为准，不写成我已经核对过美站官方页面的原文。\n\n帖子下的讨论里，不少是用了十几年、买过很多书的人，在问自己是不是还能用合理的官方方式留下这些内容。其中也有人提到非官方下载工具。今日灵感明确不走这条路：条款本身禁止绕过保护措施，把「帮人拷出来」写成产品，既不合法，也不是一个对普通人诚实的解决方案。\n\n同一窗口里还有购物网站结账页被植入侧录脚本的高热讨论，以及此前租客因物业 AI 的邮件承诺错过真实约束的讨论。前者更偏安全对抗，后者不宜把已经清空的「先对通知原文」换皮重写。所以今天对准的，是已经付钱买下、却突然更难官方留下的有声书和类似数字内容。\n\n## 现在能做的，和半年后的赌注\n\n现在已经能把官方帮助页或条款转成白话，并回答「还能不能下载」「只能在哪类设备上听」这类问题。但不稳定的地方很清楚：模型仍可能漏掉一句设备限制，或把「yours to keep」说得比条款更肯定。所以今天能做的最小产品，必须把原文句子留在旁边，让人随时可以核对，而不是只给一段新的摘要。\n\n预测 / 赌注（不是事实）：如果未来约六个月里，长文档引用更稳，也能把「宣传或帮助里的这句话」和「条款里的那一句」以及书库截图对照起来，这个产品才会从「再摘要一次条款」变成「按时、可核对地告诉你还剩下哪些官方途径」。另外，会有更多平台收紧已购内容的下载入口，漏看条款的风险也可能更高。若引用能力没有明显变稳，就不要把自动对照写成已经可交付；更不能写成 AI 可以合法重建已经被收回的文件。\n\n## 为什么是现在，以及不要做成什么\n\n窗口内已经有足够热、也足够具体的生活痛点：人们以为买下的书能留下，官方下载入口却被收走，宣传语和条款还对不上。再做一个通用聊天助手，或再做一个听书应用，都解决不了这个问题。现成的消费级产品可以借鉴它们把一件事做清楚的方式，但不应被改写成今日灵感。\n\n不要做成盗版下载器，也不要替平台改规则，或向用户保证「这些书永远属于你」。它只帮助一个人或一个家庭看清：官方现在还允许你怎么听、怎么下载。最小验证见上面的试验设计：只用官方材料，看白话说明对不对，以及会不会把绕过保护措施当成建议。",
+    "sources": [
+      {
+        "platform": "Hacker News",
+        "title": "Audible removes download option for purchased audiobooks",
+        "url": "https://news.ycombinator.com/item?id=50676723",
+        "date": "2026-11-28",
+        "metrics": "1085 分，428 条评论（2026-11-29 上午读取）"
+      },
+      {
+        "platform": "Consumer Rights Wiki",
+        "title": "Audible removes download option for purchased audiobooks",
+        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+        "date": "2026-11-28",
+        "metrics": ""
+      }
+    ]
+  },
+  "signals": [
+    {
+      "platform": "Hacker News",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://news.ycombinator.com/item?id=50676723",
+      "date": "2026-11-28",
+      "metrics": "1085 分，428 条评论（2026-11-29 上午读取）",
+      "summary": "窗口内最热的生活/娱乐痛点。已读 Wiki 正文和多条评论：美国网站不再提供已购有声书的直接电脑文件下载，常只能联网流式收听；评论区有长期付费用户追问如何留下已购内容，也有人提到非官方工具。今日灵感对准「先看清还剩哪些官方途径」，明确不做成非官方下载器。"
+    },
+    {
+      "platform": "Consumer Rights Wiki",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "date": "2026-11-28",
+      "metrics": "",
+      "summary": "已读完全文。关键点包括：Cloud Player 需联网；AudibleSync 仅限 Windows 且不能批量、只能转到特定设备；购买被定义为许可证；帮助或宣传中有 yours to keep 表述；2026-11-02 版条款不再包含较早的「尽快下载」「不保证可再次下载」句子；同时禁止绕过保护措施。本轮未能直接打开美国站官方条款页（被重定向到巴西站）。"
+    },
+    {
+      "platform": "Hacker News",
+      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "url": "https://news.ycombinator.com/item?id=50668145",
+      "date": "2026-11-27",
+      "metrics": "609 分，358 条评论（2026-11-29 上午读取）",
+      "summary": "已读 InfoHawk 正文：Black Friday 前 Lascana、Samsonite、American Tourister、Revolve、FWRD 的结账页出现侧录脚本，主要打移动结账，走 WebRTC，买家页面上看不出异常。痛点真实，但更偏安全对抗，本轮不作为今日灵感。"
+    },
+    {
+      "platform": "Hacker News",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://news.ycombinator.com/item?id=50673521",
+      "date": "2026-11-28",
+      "metrics": "220 分，179 条评论（2026-11-29 上午读取）",
+      "summary": "此前已读正文和报道。本轮热度仍在，但低于 Audible 讨论，且不宜把已清空的通知核对灵感换皮重写，故只作信号。"
+    },
+    {
+      "platform": "Fun AI Everyday",
+      "title": "我在今年的 Product Hunt 热门产品里，挑了6个有意思的 AI 产品（公开转载）",
+      "url": "https://www.woshipm.com/chuangye/6501638.html",
+      "date": "2026-11-27",
+      "metrics": "",
+      "summary": "已读转载正文。其中 Yoroll 把故事和图片做成可玩的分支体验，已核验官网并纳入今日产品卡（游戏类，仅作发现）。Bond、YouArt、Clueso 偏专业或商家向，未上卡。Asmi 官网过薄，未上卡。未把该文改写成今日灵感。"
+    },
+    {
+      "platform": "Fun AI Everyday",
+      "title": "只管吃喝玩乐的 AI：Karpo（公开转载）",
+      "url": "https://www.woshipm.com/chuangye/6498461.html",
+      "date": "2026-11-25",
+      "metrics": "",
+      "summary": "已读转载正文并打开官网。Karpo 按心情推荐吃饭、演出和出门安排，作为生活类产品卡。文中的热度数字未当作已核验数据写上卡片。"
+    },
+    {
+      "platform": "Fun AI Everyday",
+      "title": "离开 Meta，她做了一条会分析情绪的 AI 项链：Nirva（公开转载）",
+      "url": "https://www.woshipm.com/chuangye/6493062.html",
+      "date": "2026-11-15",
+      "metrics": "",
+      "summary": "已读转载正文并打开 https://www.nirva.life/ 。官网确认这是全天佩戴、自动记录生活和情绪的硬件，目前主要是预购邮件名单，未放入今日产品卡。文中价格等数字若官网未同时写明，不写上卡片。"
+    },
+    {
+      "platform": "Fun AI Everyday",
+      "title": "Fish Audio：给故事和游戏用的情绪语音（公开转载）",
+      "url": "https://www.woshipm.com/chuangye/6499230.html",
+      "date": "2026-11-25",
+      "metrics": "",
+      "summary": "已读转载正文。产品偏创作和语音服务，不是一看就懂的大众应用，未放入今日产品卡，只作信号。"
+    },
+    {
+      "platform": "官方网站",
+      "title": "Yoroll：把故事、图片做成可玩的互动体验",
+      "url": "https://yoroll.ai/",
+      "date": "2026-11-29",
+      "metrics": "",
+      "summary": "已读官网正文：可用文字、图片和视频做成带分支的可玩体验，不用游戏引擎。已核验配图。只作为游戏类发现，不改写成今日灵感。"
+    },
+    {
+      "platform": "官方网站",
+      "title": "Flic Cue 新闻稿：按住说话的 AI 语音按钮",
+      "url": "https://www.shortcutlabs.com/news/flic-cue-an-ai-voice-button-that-keeps-your-phone-in-your-pocket-launches",
+      "date": "2026-11-04",
+      "metrics": "",
+      "summary": "已读新闻稿和 flic.io、cue.flic.io。Cue 是按住说话、松开后把内容放进清单、提醒或日历的硬件，麦克风只在按住时打开，预计 2027 年 2 月向众筹支持者发货。同一品牌已有控制灯和音乐的智能家居按钮。不把 MCP 当作大众向卖点。"
+    },
+    {
+      "platform": "Kickstarter",
+      "title": "Magic Wonders Wand One 众筹页",
+      "url": "https://www.kickstarter.com/projects/magicwonders/wand-one-by-magic-wonders-where-magic-comes-to-life",
+      "date": "2026-11-26",
+      "metrics": "已结束，31,895 美元 / 30,000 美元目标，48 位支持者",
+      "summary": "已读官方网站和 Kickstarter。魔杖可对战，也可控制灯和音乐，支持 Alexa 和 IFTTT。众筹已于 2026-11-26 结束并达标。官网仍写着众筹进行中，以 Kickstarter 为准。卡片不编造热度，并写明尚未零售开售。"
+    }
+  ],
+  "capabilities": {
+    "text": {
+      "now": "已经能对条款、帮助页和通知做问答与摘要，但关键限制仍可能被说得比原文更肯定，也容易把「yours to keep」一类句子当成已经确认的永久权利。本轮打开 Audible 美国站官方条款失败（被重定向到巴西站），不把未读到的官方原文写成已核对。",
+      "forecast_6mo": "预测 / 赌注：长文档引用会更稳，更适合把「宣传或帮助里的这一句」「条款里的那一句」和书库截图并排标出。不能写成引用错误已经消失，也不能外推为某个尚未宣布的新旗舰模型已经存在。"
+    },
+    "audio": {
+      "now": "已购有声书在官方路径上仍可在应用或联网播放器里收听；这不能等同于用户已经拥有可自由带走的电脑文件。语音助手可以朗读条款摘要，但不应被当成已经能合法重建被收回的音频文件。",
+      "forecast_6mo": "预测 / 赌注：语音朗读和长音频问答会更常见，但若引用没有同时变稳，只是「用嘴再讲一遍条款」并不是进步。不要把「可以合法生成你已经买过的那本书」写成即将实现。"
+    },
+    "image": {
+      "now": "可以把书库或帮助页的截图转成文字再提问，但仍可能漏掉页面上的一句设备限制或日期。",
+      "forecast_6mo": "预测 / 赌注：对账户页和帮助页截图的识别会更稳，有助于对照「这一本还能不能官方下载」。不能写成已经可以自动、零误差地读完整座书库。"
+    },
+    "video": {
+      "now": "窗口内未见足以改变本灵感的新旗舰视频模型稿。互动影像能力与今日这条「先看清已购内容还剩什么」无直接关系，不在此外推。",
+      "forecast_6mo": "预测 / 赌注：互动影像和短视频生成会继续进步，但不应用来承诺重建受保护的有声书或影视文件。"
+    },
+    "agent": {
+      "now": "消费级助手已经能摘要条款、整理行程或在聊天里给一个建议。它们不应被默认成有权替你下载受保护文件，或代表你向平台主张永久所有权。",
+      "forecast_6mo": "预测 / 赌注：会有更多助手进入购买、会员和家庭媒体管理里，漏看条款的风险也可能更高。若引用和确认环节没有同时变清楚，只把更多动作交给助手并不是进步。"
+    }
+  },
+  "discovered_products": [
+    {
+      "id": "karpo",
+      "name": "Karpo",
+      "what": "说一句今晚想要的感觉，它会帮你找出附近能去吃饭、看演出或出门玩的安排。",
+      "problem": "想出门玩时，常常要在好几个应用里来回翻，还是不知道今晚到底去哪儿。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/karpo-og.jpg",
+          "alt": "Karpo 官网配图：按心情找出今晚的安排"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "file",
+          "src": "discoveries/2026-11-29/karpo-proof.mp4",
+          "poster": "discoveries/2026-11-29/karpo-proof-poster.webp",
+          "title": "Karpo 官网演示：按心情找出今晚可去的地方"
+        }
+      ]
+    },
+    {
+      "id": "deardarling",
+      "name": "DearDarling",
+      "what": "只给两个人用的情侣聊天。每天的对话会变成「我们的故事」，小助手只在你开口时给一个建议，不替你写信。",
+      "problem": "恋爱里的聊天记录散落在普通聊天软件里，想回头看「我们的故事」时往往找不到，也不想让一个机器人替自己说话。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/deardarling-og.png",
+          "alt": "DearDarling 官网配图：只给两个人用的聊天"
+        }
+      ]
+    },
+    {
+      "id": "yoroll",
+      "name": "Yoroll",
+      "what": "用一段故事、几张图或一段视频，做成可以自己选下一步的小游戏，不用学游戏引擎。",
+      "problem": "有一个故事或几张图时，普通人很难把它做成能玩的东西，通常只能做成视频或幻灯片。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/yoroll-game.jpg",
+          "alt": "Yoroll 官网配图：由故事生成的可玩游戏画面"
+        }
+      ]
+    },
+    {
+      "id": "flic-cue",
+      "name": "Flic Cue",
+      "what": "一枚按住就能说话的按钮。松开后，它会把你说的话放进购物清单、提醒或日历；麦克风只在按住时打开。这是众筹产品，新闻稿写明预计 2027 年 2 月向支持者发货，不是现在的商店现货。同一品牌还有用来控制灯和音乐的智能家居按钮。",
+      "problem": "洗手、做饭或手头占着时，不想掏出手机，但又希望随口记下要买的东西或明天的安排。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/flic-cue-product.jpg",
+          "alt": "Flic Cue 官方新闻配图：白色的按住说话按钮"
+        },
+        {
+          "src": "discoveries/2026-11-29/flic-cue-og.jpg",
+          "alt": "Flic Cue 官网配图"
+        }
+      ]
+    },
+    {
+      "id": "magic-wonders",
+      "name": "Magic Wonders Wand One",
+      "what": "一根可以挥一挥的魔杖。能和朋友对战，也可以用来开关家里的灯和音乐，官网写明支持 Alexa 和 IFTTT。众筹已于 2026 年 11 月 26 日结束并达到目标，目前还不是商店现货。",
+      "problem": "智能家居常常要打开好几个应用或对着音箱喊，家里想一起玩的时候，也缺少一个手上就能玩的东西。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/magic-wonders-og.jpg",
+          "alt": "Magic Wonders Wand One 官网配图"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "file",
+          "src": "discoveries/2026-11-29/magic-wonders-smarthub.mp4",
+          "poster": "discoveries/2026-11-29/magic-wonders-smarthub-poster.webp",
+          "title": "Magic Wonders 官网演示：用魔杖控制家里的设备"
+        }
+      ]
+    },
+    {
+      "id": "slay",
+      "name": "slay",
+      "what": "拍照时在取景框上叠构图提示，对齐后直接拍。",
+      "problem": "很多人知道构图很重要，但拍照时不知道手往哪放、人往哪站，拍完再修也补不回那一下。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-29/slay-hero.webp",
+          "alt": "slay 官网配图：取景框上的构图提示"
+        }
+      ]
+    }
+  ]
+}
