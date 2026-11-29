@@ -1,4 +1,4 @@
-import { Component, useCallback, useEffect, useState } from 'react'
+import { Component, useCallback, useEffect, useRef, useState } from 'react'
 import type { ReactNode, FormEvent } from 'react'
 import { createRoot } from 'react-dom/client'
 import { MotionConfig, motion } from 'motion/react'
@@ -13,6 +13,7 @@ import {
   ChevronDown,
   Compass,
   Crosshair,
+  Play,
   Layers3,
   Orbit,
   Radio,
@@ -24,7 +25,7 @@ import {
 import ReactMarkdown from 'react-markdown'
 import { Instrument } from './Instrument'
 import { states } from './types'
-import type { Brief, Content, Idea, Status } from './types'
+import type { Brief, Content, Idea, Product, Status } from './types'
 import './style.css'
 
 const base = import.meta.env.BASE_URL
@@ -85,7 +86,7 @@ function Header({ page }: { page: string }) {
         </a>
         <nav aria-label="主导航">
           {[
-            ['today', '#/', '今日简报', Radio],
+            ['today', '#/', '今日灵感', Radio],
             ['library', '#/library', '灵感库', Layers3],
             ['principles', '#/principles', '判断原则', BookOpen],
           ].map(([key, href, label, Icon]) => {
@@ -168,9 +169,10 @@ function Hero({
 }) {
   return (
     <div className="hero">
-      <div className="hero-art">
+      <figure className="hero-art">
         <Instrument />
-      </div>
+        <figcaption><span>山海之间</span><i>纸本 · 套色木刻习作</i></figcaption>
+      </figure>
       <div className="hero-copy">
         <div className="kicker">
           <span className="short-rule" />{' '}
@@ -179,11 +181,6 @@ function Hero({
         </div>
         <h2>{idea.title}</h2>
         <p>{idea.one_liner}</p>
-        <IdeaFacts className="judgments" fields={[
-          ['为什么生成这个灵感', idea.why_generated],
-          ['产品优势', idea.advantages],
-          ['主要解决什么问题', idea.problem ?? idea.pain],
-        ]} />
         <div className="tags">
           {idea.tags.map((tag) => (
             <span key={tag}># {tag}</span>
@@ -197,7 +194,7 @@ function Hero({
               aria-controls="idea-research"
               onClick={onExpand}
             >
-              {expanded ? '收起研究简报' : '阅读完整简报'}{' '}
+              {expanded ? '收起完整灵感' : '阅读完整灵感'}{' '}
               <ChevronDown
                 size={16}
                 style={{ transform: expanded ? 'rotate(180deg)' : undefined }}
@@ -208,10 +205,21 @@ function Hero({
         </div>
       </div>
       <div className="hero-foot">
-        <span>
-          <Crosshair size={13} /> {dateLabel(idea.date)}
-        </span>
-        {idea.example && <span>示例投递</span>}
+        <span><Crosshair size={13} /> {dateLabel(idea.date)}</span>
+        {idea.example && <span>示例灵感</span>}
+      </div>
+      <div className="judgments">
+        {([
+          ['为什么生成这个灵感', idea.why_generated],
+          ['产品优势', idea.advantages],
+          ['主要解决什么问题', idea.problem ?? idea.pain],
+        ] as const).map(([label, value]) => value?.length ? (
+          <details key={label}>
+            <summary>{label}<ChevronDown size={14} /></summary>
+            {typeof value === 'string' ? <p>{value}</p> :
+              <ul>{value.map((line, index) => <li key={index}>{line}</li>)}</ul>}
+          </details>
+        ) : null)}
       </div>
     </div>
   )
@@ -220,34 +228,124 @@ function mediaUrl(src: string) {
   return /^https?:\/\//i.test(src) ? src : base + src.replace(/^\/+/, '')
 }
 
+const youtubePosters: Record<string, string> = {
+  oAYuWOJpRbk: 'discoveries/2026-11-29/opencrawl-demo-thumb.jpg',
+  yyp3kCm09ok: 'discoveries/2026-11-29/opencrawl-outage-thumb.jpg',
+}
+
+type YouTubeAPI = {
+  Player: new (host: HTMLElement, options: {
+    videoId: string
+    playerVars: { playsinline: number }
+    events: { onReady: (event: { target: { playVideo(): void } }) => void; onError: () => void }
+  }) => { destroy(): void }
+}
+
+function YouTubePlate({ id, title, poster }: { id: string; title: string; poster?: string }) {
+  const [state, setState] = useState<'poster' | 'loading' | 'ready' | 'error'>('poster')
+  const host = useRef<HTMLDivElement>(null)
+  const requested = state === 'loading' || state === 'ready'
+  useEffect(() => {
+    if (!requested || !host.current) return
+    const container = host.current
+    const mount = document.createElement('div')
+    container.append(mount)
+    let player: { destroy(): void } | undefined
+    let active = true
+    const fail = () => { if (active) setState('error') }
+    const timeout = window.setTimeout(fail, 10000)
+    const start = () => {
+      const api = (window as Window & { YT?: YouTubeAPI }).YT
+      if (!api?.Player || player) return
+      player = new api.Player(mount, {
+        videoId: id, playerVars: { playsinline: 1 },
+        events: {
+          onReady: ({ target }) => {
+            if (!active) return
+            clearTimeout(timeout)
+            const frame = container.querySelector('iframe')
+            if (frame) frame.title = title
+            setState('ready')
+            target.playVideo()
+          },
+          onError: fail,
+        },
+      })
+    }
+    let script = document.querySelector<HTMLScriptElement>('script[data-youtube-player]')
+    if (!script) {
+      script = document.createElement('script')
+      script.dataset.youtubePlayer = ''
+      script.src = 'https://www.youtube.com/iframe_api'
+      document.head.append(script)
+    }
+    const timer = window.setInterval(() => {
+      start()
+      if (player) clearInterval(timer)
+    }, 100)
+    return () => {
+      active = false
+      clearInterval(timer)
+      clearTimeout(timeout)
+      player?.destroy()
+      container.replaceChildren()
+    }
+  }, [requested, id, title])
+  return <div className="film">
+    <div ref={host} className="film-player" />
+    {state !== 'ready' && <div className="film-cover">
+      {poster && <img src={mediaUrl(poster)} alt="" onError={e => { e.currentTarget.hidden = true }} />}
+      {state === 'error' ? <a href={'https://www.youtube.com/watch?v=' + id} target="_blank" rel="noreferrer">播放器未连接 · 在 YouTube 观看 ↗</a> :
+        <button disabled={state === 'loading'} aria-label={'播放 ' + title} onClick={() => setState('loading')}>
+          <Play size={16} />{state === 'loading' ? '正在连接…' : '播放演示'}
+        </button>}
+    </div>}
+  </div>
+}
+
+function ProductGallery({ product }: { product: Product }) {
+  type Plate = { kind: 'image' | 'file' | 'youtube'; src: string; title: string; poster?: string }
+  const plates: Plate[] = [
+    ...(product.images ?? []).map(image => ({ kind: 'image' as const, src: image.src, title: image.alt })),
+    ...(product.videos ?? []).map(video => video.provider === 'youtube'
+      ? { kind: 'youtube' as const, src: video.id, title: video.title || product.name,
+          poster: youtubePosters[video.id] ?? product.images?.[0]?.src }
+      : { kind: 'file' as const, src: video.src, poster: video.poster, title: video.title || product.name }),
+  ]
+  const [selected, setSelected] = useState(0)
+  const [failed, setFailed] = useState<string[]>([])
+  const available = plates.filter(plate => plate.src && !failed.includes(plate.src))
+  const plate = available[selected] ?? available[0]
+  if (!plate) return null
+  const unavailable = () => setFailed(previous => [...previous, plate.src])
+  return <div className="gallery">
+    {plate.kind === 'image' ? <a href={mediaUrl(plate.src)} target="_blank" rel="noreferrer">
+      <img src={mediaUrl(plate.src)} alt={plate.title} loading="lazy" onError={unavailable} />
+    </a> : plate.kind === 'file' ? <video key={plate.src} controls playsInline preload="metadata"
+      src={mediaUrl(plate.src)} poster={plate.poster && mediaUrl(plate.poster)} aria-label={plate.title} onError={unavailable} /> :
+      <YouTubePlate key={plate.src} id={plate.src} title={plate.title} poster={plate.poster} />}
+    {available.length > 1 && <div className="gallery-tabs" aria-label={product.name + '的媒体'}>
+      {available.map((item, i) => <button key={item.src} aria-pressed={item === plate}
+        aria-label={item.title} title={item.title} onClick={() => setSelected(i)}>
+        {item.kind !== 'image' && <Play aria-hidden="true" size={12} />}
+        {item.kind === 'image' ? '图' : '视频'} {i + 1}
+      </button>)}
+    </div>}
+  </div>
+}
+
 function ProductCards({ discovery }: Pick<Brief, 'discovery'>) {
   if (!discovery?.products.length) return null
   return (
     <section className="discoveries">
       <SectionHead title={discovery.title} icon={<Telescope />} />
       <div className="product-grid">
-        {discovery.products.map(({ id, name, what, problem, images, videos }) => (
-          <article className="product-card" key={id}>
-            <h3>{name}</h3>
-            <p>{what}</p>
-            <p className="product-problem"><strong>解决什么问题</strong>{problem}</p>
-            {!!images?.length && (
-              <div className="product-images">
-                {images.map(image => (
-                  <a key={image.src} href={mediaUrl(image.src)} target="_blank" rel="noreferrer">
-                    <img src={mediaUrl(image.src)} alt={image.alt} loading="lazy" />
-                  </a>
-                ))}
-              </div>
-            )}
-            {videos?.map(video => video.provider === 'youtube' ? (
-              <iframe key={video.id} src={'https://www.youtube.com/embed/' + video.id}
-                title={video.title || name} loading="lazy" allow="encrypted-media; picture-in-picture"
-                referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
-            ) : (
-              <video key={video.src} src={mediaUrl(video.src)} controls playsInline preload="none"
-                aria-label={video.title || name} poster={video.poster && mediaUrl(video.poster)} />
-            ))}
+        {discovery.products.map(product => (
+          <article className="product-card" key={product.id}>
+            <ProductGallery product={product} />
+            <h3>{product.name}</h3>
+            <p>{product.what}</p>
+            <details><summary>解决什么问题<ChevronDown size={14} /></summary><p>{product.problem}</p></details>
           </article>
         ))}
       </div>
@@ -295,7 +393,7 @@ function Today({
             <span className="short-rule" /> OBSERVATION DESK
           </div>
           <h1>
-            今日简报<span className="title-dot">.</span>
+            今日灵感<span className="title-dot">.</span>
           </h1>
         </div>
         <div className="intro-note">
@@ -303,8 +401,8 @@ function Today({
           {active
             ? active.idea_id
               ? active.example
-                ? '示例简报'
-                : '简报已送达'
+                ? '示例灵感'
+                : '灵感已送达'
               : '今日无新灵感'
             : '今日灵感尚未送达'}
           {!active && latest && (
@@ -336,7 +434,7 @@ function Today({
       ) : (
         <div className="empty-cover">
           <Telescope />
-          <h2>{active ? '今日无新灵感' : '等待首份研究简报'}</h2>
+          <h2>{active ? '今日无新灵感' : '等待首份灵感'}</h2>
           <a href="#/library">
             浏览灵感库 <ArrowRight size={15} />
           </a>
@@ -697,7 +795,7 @@ class ContentBoundary extends Component<
     if (this.state.failed)
       return (
         <section className="empty-cover" role="alert">
-          <h2>简报文件格式错误</h2>
+          <h2>灵感文件格式错误</h2>
           <p>请检查投递内容后重新加载。</p>
           <button className="primary" onClick={() => location.reload()}>
             重新加载
@@ -714,7 +812,7 @@ function App() {
     [error, setError] = useState('')
   const reload = useCallback(async () => {
     const r = await fetch(base + 'content.json', { cache: 'no-store' })
-    if (!r.ok) throw new Error('无法读取简报数据（' + r.status + '）')
+    if (!r.ok) throw new Error('无法读取灵感数据（' + r.status + '）')
     const d = await r.json()
     if (
       !d ||
@@ -723,7 +821,7 @@ function App() {
       !Array.isArray(d.feedback) ||
       typeof d.principles !== 'string'
     )
-      throw new Error('简报文件格式错误。')
+      throw new Error('灵感文件格式错误。')
     setData(d)
     setError('')
   }, [])
@@ -775,14 +873,14 @@ function App() {
           >
             {error ? (
               <div className="empty-cover" role="alert">
-                <h2>简报加载失败</h2>
+                <h2>灵感加载失败</h2>
                 <p>{error}</p>
                 <button className="primary" onClick={load}>
                   重新加载
                 </button>
               </div>
             ) : !data ? (
-              <p className="muted">正在读取简报…</p>
+              <p className="muted">正在读取灵感…</p>
             ) : detail ? (
               idea ? (
                 <Detail idea={idea} reload={reload} />
