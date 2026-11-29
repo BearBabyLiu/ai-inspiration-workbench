@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "title": "今天发现的好产品",
+  "products": [
+    {
+      "id": "voice-cursor",
+      "name": "Voice Cursor",
+      "what": "对着电脑或手机说话，它会把话整理成可直接发送的文字，也能按你的口令改一句话、换语气；在 Action Mode 里，你还可以说出想做的事，它在已连接的应用里执行，并把结果给你看。发邮件一类操作会先准备草稿再让人确认。官方站点写明适用于 Mac、Windows、iOS 和 Android。Product Hunt 2026-11-29 日榜第 1，本轮在第三方汇总页读取为 260 票。",
+      "problem": "很多人想事比打字快，现有输入法往往只是把话变成一堆原文，还要自己再改格式、语气，并在各个应用之间来回点。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-30/voice-cursor-ph.jpg",
+          "alt": "Voice Cursor 在 Product Hunt 上的官方宣传图：中间是语音控制条，标题为 Speak to your computer. It handles the rest."
+        },
+        {
+          "src": "discoveries/2026-11-30/voice-cursor-og.png",
+          "alt": "Voice Cursor 官方分享图：Write faster with your voice，以及 AI voice dictation for every app。"
+        }
+      ]
+    },
+    {
+      "id": "moras",
+      "name": "Moras",
+      "what": "面向美国 TikTok Shop 创作者和商家的 AI 助手。它把选品、脚本、生成可带货视频、准备发布内容和看数据放进一条流程，官网上把它写成由多个专项助手配合完成。官网写明主市场是 TikTok Shop US。本轮打开了官方首页和 About 页，并取到首页官方演示视频；未能打开「Fun AI Everyday」介绍该产品的公众号正文，所以不以那篇文章的表述为准。",
+      "problem": "想在 TikTok Shop 带货的人，往往要自己找品、写词、拍剪视频、再看数据，环节多、重复劳动也多。",
+      "images": [
+        {
+          "src": "discoveries/2026-11-30/moras-about.webp",
+          "alt": "Moras 官方 About 页画面：标题为 Content e-Commerce Agent OS，下方是 moras orchestrator 的演示窗口。"
+        },
+        {
+          "src": "discoveries/2026-11-30/moras-still-1.webp",
+          "alt": "Moras 官方页面中的选品分析角色插画：一名助手正在看手中的数据图。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "file",
+          "src": "discoveries/2026-11-30/moras-hero.mp4",
+          "poster": "discoveries/2026-11-30/moras-hero-poster.jpg",
+          "title": "Moras 官方首页演示：选品与带货助手在工作台前处理商品和数据"
+        }
+      ]
+    }
+  ]
+}
