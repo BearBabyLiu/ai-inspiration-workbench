@@ -5,6 +5,8 @@ export const states = {
   rejected: '淘汰',
 } as const
 export type Status = keyof typeof states
+export const verdictLabels = { good: '觉得好', bad: '觉得不好' } as const
+export type Verdict = keyof typeof verdictLabels
 export type Source = {
   platform: string
   title: string
@@ -61,5 +63,5 @@ export type Content = {
   ideas: Idea[]
   briefs: Brief[]
   principles: string
-  feedback: { date: string; status: Status; id: string; reason: string }[]
+  feedback: { date: string; status: Exclude<Status, 'new'> | Verdict; id: string; reason: string }[]
 }

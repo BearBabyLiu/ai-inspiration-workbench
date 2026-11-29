@@ -341,6 +341,16 @@ README 写清：如何本地启动、`data/` 含义、如何把 Grok 的每日 J
 
 ---
 
+### 访问者反馈与每日生成
+
+今日灵感、详情和灵感库卡片都按当前灵感 ID 预填 GitHub 新建 Issue。标题固定为 `灵感反馈 · 觉得好 · {idea_id}` 或 `灵感反馈 · 觉得不好 · {idea_id}`。正文保留 `idea_id:`、`verdict:`、`title:` 三行和「## 原因（可选）」段落。公开页使用 Issue 模板（`feedback-good.md` / `feedback-bad.md`）预填，以便没有仓库写入权限的访问者也能带上 `idea-feedback` 和 `feedback-good` 或 `feedback-bad` 标签。访问者在 GitHub 确认发布。提交需要 GitHub 账号。
+
+每日生成按以下顺序在已登录 `gh` 的工作机执行。
+
+1. 在仓库根目录运行 `npm run ingest:feedback`。脚本用 `gh issue list --repo BearBabyLiu/ai-inspiration-workbench --label idea-feedback --state all` 读取开放和关闭的 Issue，核对标题、正文、标签后按 Issue 编号去重，以北京时间追加到 `data/principles/feedback-log.md`。
+2. 检查日志差异，有新增反馈时先提交日志。读取更新后的完整日志，包括访问者的判断和原因，再生成当日灵感。
+3. 发布工作流仅处理投递、构建和部署。反馈导入只在工作机运行。
+
 ## 12. 验收标准
 
 1. 空库构建不报错；导入示例后，本地和构建结果里都能看到封面级今日灵感，灵感库能看到全部示例。

@@ -984,3 +984,30 @@ select option {
 .film-cover button:disabled { opacity: 1; }
 @media (max-width: 950px) { .product-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 620px) { .product-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+.archive-link { display: flex; flex: 1; flex-direction: column; }
+.idea-feedback {
+  grid-column: 1 / -1;
+  padding: 10px 14px;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+.archive-card .idea-feedback { margin-top: 14px; padding-inline: 0; }
+.idea-feedback summary {
+  display: flex; gap: 9px; align-items: center; justify-content: space-between;
+  color: var(--ink); font: 500 16px/1.6 var(--serif);
+  list-style: none;
+}
+.idea-feedback summary svg { margin-left: auto; color: var(--muted); }
+.feedback-note { display: grid; gap: 10px; max-width: 32rem; padding: 12px 0 4px; }
+.feedback-note label { display: grid; gap: 4px; font-size: 13px; }
+.feedback-note small { color: var(--muted); }
+.feedback-note input, .feedback-options button {
+  min-width: 0; padding: 6px 10px; color: var(--ink);
+  border: 1px solid var(--line); background: var(--bg); font: inherit;
+}
+.feedback-options { display: flex; gap: 8px; }
+.feedback-options button { font: 15px var(--serif); }
+.feedback-options button[aria-pressed=true] { color: var(--accent); border-color: var(--accent); }
+.feedback-note a, .visitor-verdict { color: var(--accent); font: 15px var(--serif); }
+.feedback-note a { justify-self: start; text-decoration: underline; text-underline-offset: 3px; }

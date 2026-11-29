@@ -24,7 +24,8 @@ import {
 } from 'lucide-react'
 import ReactMarkdown from 'react-markdown'
 import { Instrument } from './Instrument'
-import { states } from './types'
+import { IdeaFeedback } from './IdeaFeedback'
+import { states, verdictLabels } from './types'
 import type { Brief, Content, Idea, Product, Status } from './types'
 import './style.css'
 
@@ -221,6 +222,7 @@ function Hero({
           </details>
         ) : null)}
       </div>
+      <IdeaFeedback key={idea.id} idea={idea} />
     </div>
   )
 }
@@ -704,25 +706,28 @@ function Library({ data }: { data: Content }) {
       </div>
       <div className="archive-grid">
         {result.map((i) => (
-          <a key={i.id} className="archive-card" href={detailUrl(i.id)}>
-            <div className="card-top">
-              <time>
-                {dateLabel(i.date)}
-                {i.example ? ' · 示例' : ''}
-              </time>
-              <Seal status={i.status} />
-            </div>
-            <h2>{i.title}</h2>
-            <p>{i.one_liner}</p>
-            <div className="archive-bottom">
-              <div className="tags">
-                {i.tags.map((t) => (
-                  <span key={t}># {t}</span>
-                ))}
+          <article key={i.id} className="archive-card">
+            <a className="archive-link" href={detailUrl(i.id)}>
+              <div className="card-top">
+                <time>
+                  {dateLabel(i.date)}
+                  {i.example ? ' · 示例' : ''}
+                </time>
+                <Seal status={i.status} />
               </div>
-              <ArrowUpRight size={19} />
-            </div>
-          </a>
+              <h2>{i.title}</h2>
+              <p>{i.one_liner}</p>
+              <div className="archive-bottom">
+                <div className="tags">
+                  {i.tags.map((t) => (
+                    <span key={t}># {t}</span>
+                  ))}
+                </div>
+                <ArrowUpRight size={19} />
+              </div>
+            </a>
+            <IdeaFeedback idea={i} />
+          </article>
         ))}
       </div>
       {!result.length && (
@@ -766,7 +771,9 @@ function Principles({ data }: { data: Content }) {
           {ordered(data.feedback).map((f, i) => (
             <article className="feedback" key={i}>
               <time>{f.date}</time>
-              <Seal status={f.status} />
+              {f.status === 'good' || f.status === 'bad'
+                ? <span className="visitor-verdict">{verdictLabels[f.status]}</span>
+                : <Seal status={f.status} />}
               <h3>
                 <a href={detailUrl(f.id)}>
                   {data.ideas.find((x) => x.id === f.id)?.title || f.id}
@@ -776,7 +783,7 @@ function Principles({ data }: { data: Content }) {
             </article>
           ))}
           {!data.feedback.length && (
-            <p className="muted">尚未记录采用、观察或淘汰的反馈。</p>
+            <p className="muted">尚未记录反馈。</p>
           )}
         </aside>
       </div>

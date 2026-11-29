@@ -70,7 +70,7 @@ export async function readContent(root = process.cwd()) {
   const log = await optional(readFile(path.join(data, 'principles/feedback-log.md'), 'utf8'), '')
   const feedback = log.split(/\r?\n/).flatMap(line => {
     const [date, status, id, ...reason] = line.split('\t')
-    if (!id || !['adopted', 'watching', 'rejected'].includes(status)) return []
+    if (!id || !['adopted', 'watching', 'rejected', 'good', 'bad'].includes(status)) return []
     return [{ date, status, id, reason: reason.join('\t') }]
   }).reverse()
   return { ideas: [...ideas.values()].sort(byDate), briefs: [...briefs.values()].sort(byDate), principles, feedback }
