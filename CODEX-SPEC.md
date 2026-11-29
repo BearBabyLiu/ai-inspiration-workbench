@@ -295,6 +295,8 @@ schema 1.0 可在顶层附带 `discovered_products` 数组。每个产品包含�
 - 图片条目为 `{ "src": "discoveries/YYYY-MM-DD/demo.webp", "alt": "图片说明" }`。
 - YouTube 条目为 `{ "provider": "youtube", "id": "rEcI1MYLdjc", "title": "演示标题" }`。
 - 文件视频条目包含 `provider: "file"` 和 `src`，可附带 `poster` 和 `title`。媒体地址可使用 HTTPS 外链或相对于 `public/` 的站内路径。
+  - 公开页的站内文件视频必须提供 H.264 + AAC 的 MP4，使用 yuv420p、High@L4.0 或更低、最多 4 个参考帧、偶数宽高，并启用 `+faststart`。不要只提供 WebM/VP9 或 HEVC，也不要用 `ref=16`、高 level 的 veryslow 编码。原片无音轨时补静音 AAC，以便部分 iOS 设备正常播放。
+  - 文件播放器必须保留 `controls`、`playsinline`、`webkit-playsinline`。视频在 16:9 盒子内用 `object-fit: contain` 完整显示，避免 cover 裁切及 iOS 黑屏。控件上方不得放置拦截点击的图层。站内媒体路径继续使用 `import.meta.env.BASE_URL` 拼接。
 
 导入时，数组写入 `data/discoveries/YYYY-MM-DD.json` 的 `products` 字段，构建时按日期关联到简报。省略该字段会保留已有的当日产品数据。传入空数组会清空当日产品列表。当天没有产品时，首页直接从灵感进入信号流。
 

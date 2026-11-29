@@ -323,7 +323,7 @@ function ProductGallery({ product }: { product: Product }) {
   return <div className="gallery">
     {plate.kind === 'image' ? <a href={mediaUrl(plate.src)} target="_blank" rel="noreferrer">
       <img src={mediaUrl(plate.src)} alt={plate.title} loading="lazy" onError={unavailable} />
-    </a> : plate.kind === 'file' ? <video key={plate.src} controls playsInline preload="metadata"
+    </a> : plate.kind === 'file' ? <video key={plate.src} controls playsInline webkit-playsinline="true" preload="metadata"
       src={mediaUrl(plate.src)} poster={plate.poster && mediaUrl(plate.poster)} aria-label={plate.title} onError={unavailable} /> :
       <YouTubePlate key={plate.src} id={plate.src} title={plate.title} poster={plate.poster} />}
     {available.length > 1 && <div className="gallery-tabs" aria-label={product.name + '的媒体'}>

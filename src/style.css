@@ -961,9 +961,10 @@ select option {
   display: block;
   width: 100%;
   aspect-ratio: 16/9;
-  object-fit: cover;
   border-radius: 3px;
 }
+.gallery img, .film { object-fit: cover; }
+.gallery video { object-fit: contain; background: var(--wash); }
 .gallery img[hidden] { display: none; }
 .gallery-tabs { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
 .gallery-tabs button {
