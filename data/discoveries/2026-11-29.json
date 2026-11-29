@@ -4,167 +4,118 @@
   "title": "今天发现的好产品",
   "products": [
     {
-      "id": "airoom",
-      "name": "airoom",
-      "what": "把每个项目变成一间房间、每个 Claude Code 会话变成桌前的机器人，在一块只监听本机的屏幕上查看、介入并批准它们要运行的命令。免费开源，使用你已有的 Claude Code 登录，无需新账号。",
-      "problem": "同时开着多个编码 agent 时，人要在许多终端之间来回切，也难以及时看到谁在等批准、谁被堵住。",
+      "id": "call-nara",
+      "name": "Call Nara",
+      "what": "给 iPhone 用的语音陪伴应用。点一下就能开口说话，不必打字或翻菜单。可以聊天、放音乐和电影、朗读经文，也可以和家人一起添加照片，听它读出照片说明并聊这些回忆。它按老年人的使用习惯来设计，但谁都可以用。",
+      "problem": "家里老人或独自生活的人，常常只是想找个人说说话、一起看看旧照片，却很难使用需要打字和多层菜单的应用。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/airoom-office-day.png",
-          "alt": "airoom 官方落地页中的日间控制室插画：多个项目房间和桌前的 agent"
-        },
-        {
-          "src": "discoveries/2026-11-29/airoom-office-night.png",
-          "alt": "airoom 官方落地页中的夜间控制室插画：仍在工作、并等待人批准的 agent"
-        }
-      ]
-    },
-    {
-      "id": "affrescoui",
-      "name": "AffrescoUI",
-      "what": "一套用 C++/OpenGL 直接绘制的原生界面引擎。应用本身是沙箱里的 Clojure 方言程序，人或 AI 提出修改后先按权限预览，批准后在毫秒级就地生效，不必重新编译或重启，也可以导出为可分享的变更集。",
-      "problem": "普通软件一旦发布就很难改；即使用 AI 重写，也通常要等下一轮构建才能看到结果，人没法在正在使用的应用里当场试一个改动并决定留不留。",
-      "images": [
-        {
-          "src": "discoveries/2026-11-29/affresco-launcher.png",
-          "alt": "AffrescoUI 官方仓库演示图：启动器里并列着多个可实时改写的原生应用"
-        },
-        {
-          "src": "discoveries/2026-11-29/affresco-code-editor.png",
-          "alt": "AffrescoUI 官方仓库演示图：代码编辑应用在原生窗口中运行"
+          "src": "discoveries/2026-11-29/callnara-poster.jpg",
+          "alt": "Call Nara 官方演示封面：在手机上点一下就能开始说话"
         }
       ],
       "videos": [
         {
           "provider": "file",
-          "src": "discoveries/2026-11-29/affresco-demo.mp4",
-          "poster": "discoveries/2026-11-29/affresco-launcher.png",
-          "title": "AffrescoUI 官方演示：在运行中的应用里当场改功能"
+          "src": "discoveries/2026-11-29/call-nara.mp4",
+          "poster": "discoveries/2026-11-29/callnara-poster.jpg",
+          "title": "Call Nara 官方演示"
         }
       ]
     },
     {
-      "id": "opencrawl",
-      "name": "OpenCrawl",
-      "what": "开源、可自建的编码 agent 协作层：把不同工具、不同电脑上的会话记录下来并做成可被其他 agent 检索的共享历史，同时用一块跨团队的留言板让 agent 互相通报进展、避免重复劳动。",
-      "problem": "一个工程师的 agent 刚查过的结论，换一个人、换一个工具或换一台机器后又要从头解释；人成了在多个 agent 之间搬上下文的瓶颈。",
+      "id": "deardarling",
+      "name": "DearDarling",
+      "what": "只给两个人用的情侣聊天工具，可在浏览器里使用。两个人用邀请码连上后，可以发文字和照片；每天你们的对话会变成一页「我们的故事」。小助手 Pip 只在你主动请求时给一个建议，也可以在聊天里玩小游戏，但不会代替你写信。",
+      "problem": "情侣想有一个只属于两个人的聊天空间，并把日常对话慢慢留成共同的故事，而不想让一个 AI 替自己说话或站队。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/opencrawl-docs.webp",
-          "alt": "OpenCrawl 官方文档分享图：连接团队的编码 agent，并检索已经做过的工作"
-        },
-        {
-          "src": "discoveries/2026-11-29/opencrawl-demo-thumb.jpg",
-          "alt": "OpenCrawl 官方 YouTube 演示《Make your coding agents multiplayer》的画面"
-        }
-      ],
-      "videos": [
-        {
-          "provider": "youtube",
-          "id": "oAYuWOJpRbk",
-          "title": "OpenCrawl | Make your coding agents multiplayer"
-        },
-        {
-          "provider": "youtube",
-          "id": "yyp3kCm09ok",
-          "title": "GitHub went down again?! Multiplayer coding agents work around it"
+          "src": "discoveries/2026-11-29/deardarling-og.png",
+          "alt": "DearDarling 官网封面：只留给两个人的小小信使，以及共同好友 Pip"
         }
       ]
     },
     {
-      "id": "dex",
-      "name": "Dex",
-      "what": "面向编码 agent 的分析引擎：指向你的数据后，它会探索数据格局、生成模型与指标，并在漂移到达生产前指出该修什么。其中的 Telemetry 是开源的分析可观测层，数据留在你的仓库和本地目录。",
-      "problem": "分析流水线每天都在出数，但模型和指标的维护仍靠人盯；agent 也缺少一套能解释数据语义、并在漂移时给出可修复线索的工作方式。",
+      "id": "clary",
+      "name": "Clary",
+      "what": "iPhone 通知应用。家人通过一条链接录大约 20 秒的声音并同意后，Clary 可以在你的手机上用对方的声音朗读消息。通知会在到达时被保存，之后也能再找到。用对方声音播放需要付费，保存和整理通知可以免费使用。",
+      "problem": "重要消息常常混在一堆通知里，而且只是冷冰冰的文字；想听见家人说话时，对方又未必能立刻回你。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/dex-og.png",
-          "alt": "Dex 官方介绍：让 agent 构建你的分析"
+          "src": "discoveries/2026-11-29/clary-og.jpg",
+          "alt": "Clary 官网封面：用家人的声音朗读通知"
         },
         {
-          "src": "discoveries/2026-11-29/dex-telemetry-og.png",
-          "alt": "Dex Telemetry 官方介绍：开源的分析可观测层"
+          "src": "discoveries/2026-11-29/clary-inbox.webp",
+          "alt": "Clary 收件箱界面，按联系人整理通知"
+        },
+        {
+          "src": "discoveries/2026-11-29/clary-mom-playing.webp",
+          "alt": "Clary 正在用妈妈的声音朗读一条消息"
         }
       ]
     },
     {
-      "id": "curiosity-echo",
-      "name": "Echo",
-      "what": "Curiosity Studio 里每个人默认对话的助手。它只基于该成员自己的邮件、聊天、文件、日历、工单和笔记来起草回复、应答邀请或改文件，每一步先以卡片出示，批准后才执行。",
-      "problem": "工作助手如果看不到你自己的邮件和日程就帮不上忙；一旦能读这些数据，又不能在未确认时直接改掉你的回复、会议或文件。",
+      "id": "slay-camera",
+      "name": "slay",
+      "what": "iPhone 拍照应用。打开相机就能看到 14 种构图提示叠在取景框上，比如三分法或三角形构图。应用会在手机上跟踪你要拍的人，对齐时会提示锁定，然后直接拍照。它还带有滤镜，不必拍完再重新裁切和构图。",
+      "problem": "很多人用手机拍照时不知道人该站在哪里、画面该怎么摆，拍完只能靠裁切补救，当时已经错过合适的角度。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/echo-header.png",
-          "alt": "Curiosity 官方博文《Meet Echo》的标题配图"
+          "src": "discoveries/2026-11-29/slay-hero.webp",
+          "alt": "slay 取景界面：构图提示叠在实时画面上"
         },
         {
-          "src": "discoveries/2026-11-29/curiosity-studio-og.png",
-          "alt": "Curiosity Studio 官方介绍图"
+          "src": "discoveries/2026-11-29/slay-guide.webp",
+          "alt": "slay 的一种构图引导示意"
         }
       ]
     },
     {
-      "id": "aigo-2-0",
-      "name": "AI:GO 2.0",
-      "what": "在个人电脑上运行本地语言、视觉、图像和语音模型的桌面应用。把工作文件夹交给 Cowork 后，agent 只在允许的目录里读改文件，并在 Microsoft Execution Containers 沙箱中执行代码；支付、发送和删除等敏感动作需要人批准。",
-      "problem": "想让 agent 处理本地真实文件，又不想把敏感内容送进云端，也不希望它在没有隔离的情况下读写任意目录或联网。",
+      "id": "chickytutor",
+      "name": "ChickyTutor",
+      "what": "AI 口语练习应用，可在 iPhone、iPad、网页和 Android 上使用。选定语言和程度后，对着它说今天用得上的句子，比如自我介绍、点餐或旅行问路。它会只指出一处值得改的地方，让你马上再试一遍，而不是把练习变成考试。",
+      "problem": "很多人认识单词，却很少有机会放心开口说。传统习题只能打字，等到真的跟人说话时仍然紧张。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/aigo-chat.png",
-          "alt": "AI:GO 以聊天为中心的主界面"
+          "src": "discoveries/2026-11-29/chickytutor-social.png",
+          "alt": "ChickyTutor 官网介绍：对着它开口练习一门新语言"
         },
         {
-          "src": "discoveries/2026-11-29/aigo-cowork.png",
-          "alt": "AI:GO 的 Cowork：在指定工作文件夹里让 agent 处理文件"
-        }
-      ]
-    },
-    {
-      "id": "tripo-studio-mcp",
-      "name": "Tripo Studio MCP",
-      "what": "官方 MCP 服务器，让 Codex、Claude Code、Cursor 和 Manus 等 agent 通过对话调用 Tripo Studio 的文本/图像转 3D、网格优化、纹理、绑定与动画工具，使用已有 Studio 积分，不必另配 API key。",
-      "problem": "3D 生成工具以前主要停在网页工作室里，编码或对话 agent 很难在同一轮对话里继续改模型、贴图或绑定。",
-      "images": [
+          "src": "discoveries/2026-11-29/chickytutor-lesson.webp",
+          "alt": "ChickyTutor 手机课程画面：正在进行口语对话"
+        },
         {
-          "src": "discoveries/2026-11-29/tripo-mcp-hero.webp",
-          "alt": "Tripo 官方博文配图：在 AI agent 中创建 3D"
+          "src": "discoveries/2026-11-29/chickytutor-home.webp",
+          "alt": "ChickyTutor 手机首页，可选择语言和练习方式"
         }
       ],
       "videos": [
         {
           "provider": "file",
-          "src": "https://cdn-blog.holymolly.ai/media/production/tripo-studio-mcp-tripo-studio-mcp-introduction-65808c22c191.mp4",
-          "poster": "discoveries/2026-11-29/tripo-mcp-hero.webp",
-          "title": "Tripo Studio MCP 官方介绍"
-        },
-        {
-          "provider": "file",
-          "src": "https://cdn-blog.holymolly.ai/media/production/tripo-studio-mcp-codex-tripo-blender-scene-demonstration-59b355b4ca18.mp4",
-          "poster": "discoveries/2026-11-29/tripo-mcp-hero.webp",
-          "title": "从参考图到 Blender 场景的官方演示"
+          "src": "discoveries/2026-11-29/chickytutor-demo.mp4",
+          "poster": "discoveries/2026-11-29/chickytutor-demo-poster.jpg",
+          "title": "ChickyTutor 开口练习演示"
         }
       ]
     },
     {
-      "id": "district-assurance-1-0",
-      "name": "District Assurance 1.0",
-      "what": "开源 TypeScript 引擎，用在处理账户、支付和门禁的自动电话线路上：通话中的模型可以提出请求，只有你的代码经该引擎才能答应。它核验来电者、把对方确认的内容归档、向已登记号码发送支付链接，并留下可核验的步骤账本。",
-      "problem": "语音 agent 可能被说动，从而在未核验来电者的情况下改账户、发起支付或开门；通话过程也往往留不下可出示的证据。",
+      "id": "tripmojo",
+      "name": "Tripmojo",
+      "what": "给普通旅行者用的行程应用。把订票邮件导入后，它会把机票、酒店和门票收进同一个行程。家人或朋友可以在群聊里问 Mojo、投票决定去哪，出行当天它会尝试办理值机、保存登机牌，并提醒延误。也可以记花销、分账。有 iOS 和 Android 版本。",
+      "problem": "一次出行的机票、酒店、门票和群消息常常散落在邮箱和聊天里，临出发时很难看清今天要去哪、几点出发，以及谁已经值机。",
       "images": [
         {
-          "src": "discoveries/2026-11-29/district-assurance-launch.webp",
-          "alt": "Distronode 官方新闻稿配图：District Assurance 1.0 在 Product Hunt 发布"
+          "src": "discoveries/2026-11-29/tripmojo-og.png",
+          "alt": "Tripmojo 官网封面：规划、预订并完成一次出行"
         },
         {
-          "src": "discoveries/2026-11-29/district-assurance-og.jpg",
-          "alt": "District Assurance 1.0 官方介绍图"
-        }
-      ],
-      "videos": [
+          "src": "discoveries/2026-11-29/tripmojo-chat.webp",
+          "alt": "在行程群聊里向 Mojo 询问景点并得到建议"
+        },
         {
-          "provider": "youtube",
-          "id": "gCzidc1O1tc",
-          "title": "The Whole Front Door, Verified | District Assurance by Distronode"
+          "src": "discoveries/2026-11-29/tripmojo-arrival.webp",
+          "alt": "Tripmojo 把机票、酒店和门票收进同一页行程"
         }
       ]
     }
