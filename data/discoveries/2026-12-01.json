@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "title": "今天发现的好产品",
+  "products": [
+    {
+      "id": "cadyam",
+      "name": "CadYam",
+      "what": "一个免费的设计应用，人和 AI 助手在同一个文件里工作：可以按真实尺寸画户型、安排翻新并走进去看，也可以按自己的尺寸打服装纸样，或告诉助手怎么剪视频。助手先提出改动，你再批准；还可以在画面上钉一个点，指出要改的位置。官方站点写明适用于 macOS、Windows 和 Linux。Product Hunt 2026-11-30 日榜第 8，本轮读取为 103 分、21 条评论。",
+      "problem": "很多人想改家里的布局、做一件衣服或剪一段视频，但传统设计软件难以上手，只靠文字跟 AI 反复描述「左边那个角落」又说不清楚。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-01/cadyam-official.jpg",
+          "alt": "CadYam 官方界面：左侧是带客厅和卧室面积的户型图，右侧是同一栋带平开窗小屋的 3D 模型，并可见 Walk through 按钮。"
+        },
+        {
+          "src": "discoveries/2026-12-01/cadyam-ph.jpg",
+          "alt": "CadYam 在 Product Hunt 上的产品图：两层户型平面图与切开的 3D 模型并排，右侧是 Claude Code 提出 6 条改动、等待 Approve 或 Reject 的面板。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "lUxQnngojaY",
+          "title": "CadYam 官方频道演示：用 AI 给两居室做室内设计（Apartment Design Demo）"
+        }
+      ]
+    },
+    {
+      "id": "local-bakery",
+      "name": "Local Bakery",
+      "what": "装在电脑上的 AI 创作工作室，可以在自己的机器上、租来的显卡上，或用已有的模型接口，生成、剪辑并发布照片、视频和音乐。官网写明支持 macOS、Windows 和 Linux；本地生成需要约 24 GB 或以上显存。本轮打开了官方首页，Show HN 发布于 2026-11-30T15:30:36Z，2026-12-01 07:16（北京时间）用 Algolia 读取为 17 points。",
+      "problem": "很多人想做 AI 视频，但不希望每一段都只能在网页里按次计费，也希望生成之后还能在同一个地方剪辑、配音和发布。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-01/localbakery-og.jpg",
+          "alt": "Local Bakery 官方宣传图：标题为 Bake AI videos on your own machine，右侧笔记本电脑里是带时间轴、预览窗和音轨的剪辑界面。"
+        }
+      ]
+    }
+  ]
+}
