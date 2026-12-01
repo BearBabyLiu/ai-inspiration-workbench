@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "title": "今天发现的好产品",
+  "products": [
+    {
+      "id": "artspark-knit",
+      "name": "Artspark Knit",
+      "what": "在网页里输入一句话或上传一张照片，现场生成提花毛衣设计，看过预览再下单，由 Printful 织成真实毛衣，官方标价从 65 美元起。Show HN 发布于 2026-12-01T18:10:26Z，本轮 2026-12-02 07:16（北京时间）用 Algolia 读取为 10 分、3 条评论。创始人在帖中说明，为了让生成快到像搜索而不是慢慢提示，自己做了预览，并把图案量化到 4 种纱线、映射到衣身和袖子模板。评论里有人指出站点目前几乎都是生成或预览图、缺少实拍成品，创始人表示认可并说会补上；结账页可以看到来自生产方的预览。",
+      "problem": "很多人想做一件带自己点子的毛衣，但既不会自己画适合编织的图，也不想只得到一张无法下单的概念图。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-02/artspark-knit.jpg",
+          "alt": "Artspark 官方宣传图：雪地上五件定制提花毛衣，包括霸王龙拉雪橇、包豪斯圣诞树、 Delft 蓝村庄、金色冷杉和白鸽图案，上方是红色的 JOY 字样。"
+        }
+      ]
+    },
+    {
+      "id": "talkme",
+      "name": "TalkMe",
+      "what": "一个语言学习应用，让人和 AI 外教在点餐、出行、面试等真实场景里开口练习，系统会当场纠正用词和语法，并给出更自然的说法。官方站点写明支持 14 种语言；本轮打开了 App Store 页面，可见 4.9 分（约 1.3K 个评分）。它来自今天看啥列表中 Fun AI Everyday 约 19 小时前的更新，以及已读完的人人都是产品经理 2026-12-01 公开转载。本轮使用 App Store 官方截图，以及官方频道 @talkmeai 的演示视频。",
+      "problem": "很多人认识单词，但真到餐厅点餐或开口说话时会紧张、组织不好句子，也不一定有机会反复和真人练习。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-02/talkme-ss2.png",
+          "alt": "TalkMe 官方 App Store 截图：AI 外教在咖啡场景里问「What can I get started for you?」，用户练习说要一杯中杯热美式，界面标注 Stress-Free 和 10,000+ Real Scenarios。"
+        },
+        {
+          "src": "discoveries/2026-12-02/talkme-ss3.png",
+          "alt": "TalkMe 官方 App Store 截图：视频通话里用户说「I not good English」，应用先改成「I am not good at English」，再给出更自然的说法「My English isn't that good」。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "meHWzO7SMZU",
+          "title": "TalkMe 官方频道演示：Meet TalkMe - Your Personal Language Partner"
+        }
+      ]
+    }
+  ]
+}
