@@ -135,9 +135,6 @@ async function importInbox(root, pending) {
     const old = await optional(readFile(file, 'utf8'), null)
     if (!old) continue
     const prior = parseMarkdown(old).meta
-    if (!prior.example && prior.idea_id && brief.idea_id && prior.idea_id !== brief.idea_id) {
-      throw new Error(brief.date + ' — 已存在另一条正式灵感 ' + prior.idea_id)
-    }
     if (!prior.example && brief.example || prior.idea_id && !brief.idea_id && !prior.example) {
       throw new Error(brief.date + ' — 新投递与已有正式简报冲突')
     }
