@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "title": "今天发现的好产品",
+  "products": [
+    {
+      "id": "guitarist-tools",
+      "name": "guitarist.tools",
+      "what": "一个免费、开源、可在本地使用的吉他练习工具。把一首歌导入后，能在电脑上用 AI 把人声、鼓、贝斯和吉他分开，关掉原曲吉他就能跟着弹；也可以写或导入六线谱，并用 Neural Amp Modeling 的音色回放。网页版可练习和看谱，桌面版才提供本地分轨和更低延迟的音频。Show HN 发布于 2026-12-02T20:40:38Z，本轮 2026-12-03 07:08（北京时间）用官方 Firebase 读取为 40 分、14 条评论。本轮使用官方截图，以及官方站点给出的 YouTube 演示（UYn9fmuRc7U）。",
+      "problem": "很多人想对着自己喜欢的歌练吉他，但既不容易把原曲里的吉他单独拿掉，也不想为了分轨和节拍器在好几个软件之间来回切换。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-03/guitarist-songs.webp",
+          "alt": "guitarist.tools 官方截图：歌曲练习界面，可见分轨后的人声、鼓、贝斯和吉他轨道，以及跟随原曲节奏的智能节拍器。"
+        },
+        {
+          "src": "discoveries/2026-12-03/guitarist-tabs.webp",
+          "alt": "guitarist.tools 官方截图：六线谱编辑和回放界面，可查看和编写分轨谱面。"
+        },
+        {
+          "src": "discoveries/2026-12-03/guitarist-rig.webp",
+          "alt": "guitarist.tools 官方截图：Neural Amp Modeling 音色链界面，可组合箱体和效果器预设。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "UYn9fmuRc7U",
+          "title": "guitarist.tools 官方站点演示：日常练习、音轨分离、谱面回放和 NAM 音色"
+        }
+      ]
+    },
+    {
+      "id": "readywhen",
+      "name": "readywhen",
+      "what": "一个装在手机上的个人助理。你可以打电话、发消息、发语音或发照片给它，让它记住你答应过的事、告诉你谁还在等你，并起草下一步；官方写明发出任何回复或改动都要先经过你同意。本轮打开了 Product Hunt 和官方站点：创始人举例包括把白板照片整理成方案、帮你找见面地点、把收据记到某个项目。它出现在 Product Hunt 2026-12-02 日榜，2026-12-03 07:08（北京时间）读取为第 2、231–232 分、26 条评论。本轮使用官方宣传图和 Product Hunt 发布图；没有找到可嵌入的官方 YouTube 演示，故不附视频。",
+      "problem": "很多人一天里随口答应了不少事，等坐下来时已经记不清谁还在等、该先回哪一件，又担心一个自动助手没问过自己就把消息发出去。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-03/readywhen-og.jpg",
+          "alt": "readywhen 官方首页图：手机上的个人助理界面，强调可以打电话、发语音或发消息，让它帮忙处理待办。"
+        },
+        {
+          "src": "discoveries/2026-12-03/readywhen-ph.jpg",
+          "alt": "readywhen 在 Product Hunt 发布时的产品图：展示在手机里呼叫或留言给助理、由它整理待办的使用方式。"
+        }
+      ]
+    }
+  ]
+}
