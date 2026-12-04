@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "title": "今天发现的好产品",
+  "products": [
+    {
+      "id": "finerd-split",
+      "name": "finerd split",
+      "what": "把 AI 分账助手加进已有的 WhatsApp、Telegram 或 iMessage 群。用平常说话的方式说「我付了 300 美元的 Airbnb」，或直接丢一张收据，它会记下这笔钱、算出谁欠谁，也可以按人、按菜品拆，或把某个人排除在外。朋友不必再另装一个分账 App，也不必为了 AA 再拉所有人去注册。",
+      "problem": "朋友聚餐或一起旅行时，总要另开一个分账软件、把所有人拉去注册，或在群里一遍遍追问钱转了没有；不喝酒的人还经常被均摊到自己没消费的部分。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-05/finerd-split-og.jpg",
+          "alt": "finerd split 官方图：在已有群聊里分账，并算出谁该付给谁。"
+        },
+        {
+          "src": "discoveries/2026-12-05/finerd-split-receipt.jpg",
+          "alt": "finerd split 官方演示：把收据发到群里，由助手识别这笔消费。"
+        },
+        {
+          "src": "discoveries/2026-12-05/finerd-split-ph.jpg",
+          "alt": "finerd split 在 Product Hunt 发布时的产品图。"
+        }
+      ]
+    },
+    {
+      "id": "deeta",
+      "name": "Deeta",
+      "what": "在 iPhone 上记住你对亲友和熟人还知道些什么：谁过生日、谁吃素、谁想要什么礼物。它从手机里已有的通讯录起步，你可以用平常的话问「下一个生日是谁」，或告诉它「Tom 吃素」。查找在手机本地完成，改动要你确认后才写下。",
+      "problem": "朋友孩子的名字、谁过生日、谁吃素、谁想要什么礼物，这些细节散落在脑子里和聊天记录里，真要用的时候经常想不起来；普通通讯录通常只存电话和邮箱。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-05/deeta-og-launch.png",
+          "alt": "Deeta 官方介绍图：把你对每个人还知道的细节，留在一个可问的私人地方。"
+        },
+        {
+          "src": "discoveries/2026-12-05/deeta-screen-ask.jpg",
+          "alt": "Deeta 应用截图：用平常的话询问通讯录里的人。"
+        },
+        {
+          "src": "discoveries/2026-12-05/deeta-ph.jpg",
+          "alt": "Deeta 在 Product Hunt 发布时的产品图。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "8LuA7xq6hOs",
+          "title": "Deeta 官方 48 秒介绍：记住你对身边人还知道的那些细节"
+        }
+      ]
+    }
+  ]
+}
