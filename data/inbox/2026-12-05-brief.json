@@ -66,42 +66,48 @@
       "title": "加油时不要让一次加满（2026-12-04 20:00 第 1 名）",
       "url": "https://dataxapi.com/zh/tools/hot-search/weibo/2026-12-04/",
       "date": "2026-12-04",
-      "metrics": "热度 1,093,268。本轮于 2026-12-05 07:09（北京时间）读到该存档。"
+      "metrics": "热度 1,093,268。本轮于 2026-12-05 07:09（北京时间）读到该存档。",
+      "summary": "窗口内最可核验的高热生活痛点：dataxapi 在 2026-12-04 20:00（北京时间）记录该话题排微博热搜第 1 名，热度 1,093,268。用于启发今日灵感，不当成产品卡。"
     },
     {
       "platform": "新浪新闻转载",
       "title": "加油跳枪别硬凑整（芝能-芯芯）",
       "url": "https://www.sina.cn/news/detail/5372499300974722.html",
       "date": "2026-12-04",
-      "metrics": "页面标注 20:25。已读完全文。"
+      "metrics": "页面标注 20:25。已读完全文。",
+      "summary": "已读完新浪转载正文。说明把风险集中在油枪跳停后再硬灌凑整，而不是标题里的「不要加满」。转载还写到话题页阅读约 1732.5 万、讨论约 3823（截至当晚）；这是转载里的数字，本轮没有打开微博官方话题页。用于启发今日灵感，不当成产品卡。"
     },
     {
       "platform": "每日经济新闻",
       "title": "“小林制药毒保健品已致数百人死亡”登顶热搜",
       "url": "https://www.nbd.com.cn/articles/2026-12-04/4668878.html",
       "date": "2026-12-04",
-      "metrics": "页面标注 2026-12-04 23:21:22。dataxapi 12-04 20:00 存档第 4 名、热度 564,160；XTikAPI 12-05 06:00 存档第 1 名、标注 26 万。只作痛点信号，不成产品卡。"
+      "metrics": "页面标注 2026-12-04 23:21:22。dataxapi 12-04 20:00 存档第 4 名、热度 564,160；XTikAPI 12-05 06:00 存档第 1 名、标注 26 万。只作痛点信号，不成产品卡。",
+      "summary": "已读每日经济新闻和中新网正文。标题里的「数百人死亡」与公司口径只并陈，不选一边写成现在时结论，也不做成「能鉴定有没有毒」的产品。只作痛点信号，不写入今日灵感，不成产品卡。"
     },
     {
       "platform": "Product Hunt",
       "title": "finerd split — 2026-12-04 日榜第 1",
       "url": "https://www.producthunt.com/leaderboard/daily/2026/12/4",
       "date": "2026-12-04",
-      "metrics": "2026-12-05 07:10–07:20（北京时间）两次抓取，score 分别为 301 与 303，评论 42。"
+      "metrics": "2026-12-05 07:10–07:20（北京时间）两次抓取，score 分别为 301 与 303，评论 42。",
+      "summary": "把 AI 分账助手加进已有的 WhatsApp / Telegram / iMessage 群，说话或发一张收据就能 AA。2026-12-05 07:10–07:20（北京时间）两次读取 12-04 日榜，score 为 301 和 303，评论 42。已读完产品页后做成今日产品卡。"
     },
     {
       "platform": "Product Hunt",
       "title": "Deeta — Remembers what you need to know about your contacts",
       "url": "https://www.producthunt.com/products/deeta",
       "date": "2026-12-04",
-      "metrics": "同日榜 score 115、评论 10。官方 YouTube id：8LuA7xq6hOs。"
+      "metrics": "同日榜 score 115、评论 10。官方 YouTube id：8LuA7xq6hOs。",
+      "summary": "在 iPhone 上记住你对亲友还知道些什么，用平常的话就能问。同日榜 score 115、评论 10。官方介绍视频 id 为 8LuA7xq6hOs，已做成今日产品卡。"
     },
     {
       "platform": "Fun AI Everyday",
       "title": "一个非程序员做了款免费的 AI 生图工具，上线一个月，月活用户突破100万",
       "url": "https://www.woshipm.com/chuangye/6505484.html",
       "date": "2026-12-04",
-      "metrics": "人人都是产品经理公开转载，介绍 Raphael AI。只作线索，不改写成灵感，也未做成今日产品卡。"
+      "metrics": "人人都是产品经理公开转载，介绍 Raphael AI。只作线索，不改写成灵感，也未做成今日产品卡。",
+      "summary": "已读人人都是产品经理转载，介绍 Raphael AI。只作线索，不改写成今日灵感，也未做成今日产品卡。"
     }
   ],
   "capabilities": {
