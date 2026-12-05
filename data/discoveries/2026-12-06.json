@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "title": "今天发现的好产品",
+  "products": [
+    {
+      "id": "clipjack",
+      "name": "Clipjack",
+      "what": "把 GTA VI 的直播或自己录下的游戏画面，自动切成竖屏、带字幕的短片段。它会按声音突然变大、画面里的动作，以及当时说了什么来找高潮，再让你下载，或发到 YouTube Shorts 和 X。官网写明目前只做 GTA VI，第一次处理一条直播不用绑卡。",
+      "problem": "游戏直播或录像往往长达几十分钟甚至几小时，人要自己一遍遍找可以发的片段、再裁成竖屏、配字幕，很费时间；现成的剪辑工具通常还要自己盯时间轴。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-06/clipjack-og.png",
+          "alt": "Clipjack 官方图：把 GTA VI 的游戏画面切成可以转发的竖屏片段。"
+        },
+        {
+          "src": "discoveries/2026-12-06/clipjack-yt.jpg",
+          "alt": "Clipjack 官方介绍视频封面。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "UoLW5tiUFLA",
+          "title": "Clipjack 官方介绍：把 GTA VI 直播切成可转发的短片段"
+        }
+      ]
+    },
+    {
+      "id": "toat",
+      "name": "Toat",
+      "what": "给 AI 助手单独准备一台云端手机。航班延误、改车、改晚饭这类事，由这台手在日历、邮件和常用 App 里改，重要决定仍要你先同意。这样你可以把自己的手机先放下。",
+      "problem": "日常行程一改，就要在自己的手机上打开好几个 App 改来改去；把助手放在电脑浏览器里，又用不了手机上的那些 App。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-06/toat-og.png",
+          "alt": "Toat 官方图：助手拥有自己的手机，你的手机可以先放下。"
+        },
+        {
+          "src": "discoveries/2026-12-06/toat-yt.jpg",
+          "alt": "Toat 相关介绍视频封面。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "HciBG9A60Aw",
+          "title": "Toat 相关短视频：助手拥有自己的手机"
+        }
+      ]
+    },
+    {
+      "id": "pongbot-aura",
+      "name": "Pongbot Aura",
+      "what": "一台同时用于网球、匹克球和板式网球的智能发球机。它可以看你有没有回到位置再发下一个球，也可以用摄像头看动作并用语音给指导，而不只是按固定间隔发球。已读公开转载写明，Kickstarter 众筹约 400 万美元、4836 名支持者；本轮在 Kickstarter 公开页读到同样的支持者数字，以及已筹 HK$ 31,482,453。",
+      "problem": "普通球友很难耐心地连续给一个固定落点，请教练又贵；传统发球机虽然能改球路，但通常要你自己先会编排训练，也不会看你有没有回到位置。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-06/aura-ks.jpg",
+          "alt": "Pongbot Aura 在 Kickstarter 上的产品图。"
+        },
+        {
+          "src": "discoveries/2026-12-06/aura-yt.jpg",
+          "alt": "Pongbot Aura 官方介绍视频封面。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "DuoS6RdnKK0",
+          "title": "Pongbot Aura 官方介绍：能看动作、能给指导的智能发球机"
+        }
+      ]
+    }
+  ]
+}
