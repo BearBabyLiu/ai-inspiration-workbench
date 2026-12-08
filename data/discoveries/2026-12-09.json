@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "title": "今天发现的好产品",
+  "products": [
+    {
+      "id": "supernori",
+      "name": "SuperNori",
+      "what": "一个给全家共用的 AI 助手，放在家里的 Nori 家庭屏幕上，也可以在手机和网页里用。家人可以用说话让它排一周晚饭、按家里人数和忌口列购物清单，并把清单发到买菜应用。它有自己的云端浏览器和邮箱，可以打电话订餐厅，购物要先经家人同意。官网称它是能把事情办完的家庭 AI 助手，而不只是一块日历屏。TechCrunch 写明，2026 年 12 月 8 日起先向已有家庭屏幕的用户开放，没用屏幕的应用用户下个月再开放。",
+      "problem": "家里的日程、买菜和晚饭常常散在不同人的手机里。普通个人助手只记得一个人的事，一家人要一起安排的琐事仍然要有人盯着、再分别去做。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-09/nori-family-hub.webp",
+          "alt": "Nori 家庭屏幕放在餐桌上，屏幕上是一家人共用的日历和安排。"
+        },
+        {
+          "src": "discoveries/2026-12-09/nori-yt-oj68pagWUoQ.jpg",
+          "alt": "SuperNori 官方发布视频封面：联合创始人坐在家庭中枢屏旁，屏幕上写着 SuperNori。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "oj68pagWUoQ",
+          "title": "Introducing SuperNori: The First Family AI Agent that gets things done in the real world."
+        }
+      ]
+    },
+    {
+      "id": "sayo",
+      "name": "Sayo",
+      "what": "电脑上的实时翻译。它听电脑正在播放的声音，在 Zoom、Meet、Teams 这类通话，或 YouTube 这类视频上面，叠一层你的语言的字幕，并朗读译文。朗读时把原来的声音压低，但不静音，所以还能听出是谁在说、语气怎样。官网写明支持 78 种语言，不用让一个机器人加入通话。可用于 Apple 芯片的 Mac，以及 Windows 10 和 11。",
+      "problem": "看外语视频或开外语电话时，各家会议软件的翻译往往只在自己的应用里。换一个视频网站或聊天软件，就要另找翻译，也容易听不清原来的语气。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-09/sayo-ph-call.jpg",
+          "alt": "Sayo 产品图：视频通话上叠着西班牙语原句和英语译文，旁边可以调低原声。"
+        },
+        {
+          "src": "discoveries/2026-12-09/sayo-ph-video.jpg",
+          "alt": "Sayo 产品图：YouTube 日语烹饪视频上叠着英语字幕和翻译面板。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "6t-8gHdagJc",
+          "title": "Sayo - Real-time AI translator"
+        }
+      ]
+    },
+    {
+      "id": "nothing-ear-note",
+      "name": "Nothing Ear (note)",
+      "what": "Nothing 的一副入耳式耳机。充电盒侧面有 RECORD 键，可以录线下会议和通话；配套的 Essential 应用把录音转成文字稿、摘要和待办。充电盒里的麦克风最远能收到约 5 米外的声音。",
+      "problem": "线下开会或打电话时，重要的话一说完就过去了。专门的录音笔是要额外带着、额外充电的一件东西。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-09/nothing-earnote-yt-lpEWy4Ipy44.jpg",
+          "alt": "Nothing 官方视频封面：印着 NOTHING 的金属充电盒特写。"
+        },
+        {
+          "src": "discoveries/2026-12-09/nothing-earnote-x.jpg",
+          "alt": "Nothing 官方发布配图：代言人拿着充电盒、戴着耳机。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "lpEWy4Ipy44",
+          "title": "Introducing Ear (note)"
+        }
+      ]
+    }
+  ]
+}
