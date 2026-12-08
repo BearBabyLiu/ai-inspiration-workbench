@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "title": "今天发现的好产品",
+  "products": [
+    {
+      "id": "miga",
+      "name": "Miga",
+      "what": "一个 iPhone 菜谱应用。在 TikTok、Instagram 或 YouTube 上看到一条做饭视频，用分享按钮交给 Miga，它会看视频、听声音、读画面上的字和说明，整理出食材、用量和步骤。视频没写用量时，它会估算，并标明这是大约的量。存下来的菜谱可以按食材搜索、排进一周计划、生成购物清单，做饭时一步一步看，屏幕保持常亮。原视频被删了，菜谱还在。官网写明目前只有 iPhone，可免费试用，之后是订阅；Android 以后再出。",
+      "problem": "在短视频里看到想做的菜，收藏之后常常找不到。视频里经常没写用量，或者只口头说、只在画面上出现，自己整理菜谱容易漏，到了要做的时候又对不上原来那条视频。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-08/miga-appstore-01.png",
+          "alt": "Miga 应用商店图：手机里的今日计划和菜谱收藏，周围是短视频和社交应用图标。"
+        },
+        {
+          "src": "discoveries/2026-12-08/miga-yt-jKvC8aAV8vo.jpg",
+          "alt": "Miga 官方演示封面：From recipe video to real recipe，旁边是从视频整理出的食材和步骤。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "jKvC8aAV8vo",
+          "title": "Miga: from recipe video to real recipe"
+        }
+      ]
+    },
+    {
+      "id": "index-for-mac",
+      "name": "Index for Mac",
+      "what": "Mac 上的文件查找工具，用来代替只认文件名的访达。你可以用自己记得的说法描述一个文件，比如「带宠物条款的租约」或「leo 的出生证明」，它从文件内容里找，文件名叫 IMG_4802 也能找到。它会按文件内容自己建一层叫 Spaces 的分类，原来的文件不搬家。有时你要的不是文件，而是里面的一句答案，它会读相关文件，用一句话回答，并指出出自哪一页。官网写明需要 macOS 26 或更新；文件在你的 Mac 上读取。如果选用 AI，只把文字发给你自己的 ChatGPT 或 Claude；也可以不用 AI。",
+      "problem": "电脑里的文件常常叫 IMG_3310、Scan 9 这种名字。只记得里面写了什么、不记得文件名时，在访达里要翻下载、桌面和网盘，打开好几个文件才能找到对的那一页。",
+      "images": [
+        {
+          "src": "discoveries/2026-12-08/index-site-home.jpg",
+          "alt": "Index 官网首页：可以提问或查找文件，并显示自己整理出的空间和最近打开的文件。"
+        },
+        {
+          "src": "discoveries/2026-12-08/index-yt-TT-bBOwIXTU.jpg",
+          "alt": "Index 官方演示封面：Find anything, instantly，搜索 leo birth certificate 找到名为 IMG_4802 的文件。"
+        }
+      ],
+      "videos": [
+        {
+          "provider": "youtube",
+          "id": "TT-bBOwIXTU",
+          "title": "Index for Mac - A Finder that finds things for you"
+        }
+      ]
+    }
+  ]
+}
