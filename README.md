@@ -35,6 +35,10 @@ npm run dev
 
 日常自动发布时，授予仓库写权限的研究侧只需把每日 JSON 提交到 main 的 inbox。Actions 完成安装、校验、导入、构建、归档提交和发布。归档仅在 data 发生变化时提交，使用工作流内置令牌。分支保护规则需允许工作流提交归档。研究侧可以读取反馈流水，在后续研究中调整原则。
 
+## 小鲜管家众筹方案页
+
+独立页面放在 `public/xiaoxian/`，构建后随 GitHub Pages 一起发布。直达地址为 `https://bearbabyliu.github.io/ai-inspiration-workbench/xiaoxian/`。该页不改动工作台首页和原有阅读、筛选、反馈功能。
+
 ## 验证静态产物
 
 ```sh
